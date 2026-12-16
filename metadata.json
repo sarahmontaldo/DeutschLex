@@ -1,8 +1,0 @@
-{
-  "name": "German Vocabulary & Dictionary",
-  "description": "A comprehensive German dictionary and vocabulary app with der/die/das article tracking, CEFR levels, grammar notes, audio pronunciation, and smart search.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}

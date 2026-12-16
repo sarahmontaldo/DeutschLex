@@ -1,24 +1,4 @@
-async function lookupGermanWord(word) {
-  const SUPABASE_URL = "https://wdsniahsynjeszrgghry.supabase.co";
-  const SUPABASE_KEY = "sb_publishable_8Gs30V8eHi78ttCNyMwpWQ_lU7Ug-ST"; // Paste your full publishable key here
-
-  try {
-    const response = await fetch(`${SUPABASE_URL}/rest/v1/german_words?word=eq.${encodeURIComponent(word)}`, {
-      method: "GET",
-      headers: {
-        "apikey": SUPABASE_KEY,
-        "Authorization": `Bearer ${SUPABASE_KEY}`,
-        "Content-Type": "application/json"
-      }
-    });
-
-    const data = await response.json();
-    return data;
-  } catch (error) {
-    console.error("Error fetching word from Supabase:", error);
-    return null;
-  }
-}import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { Header } from './components/Header';
 import { WordCard } from './components/WordCard';
 import { WordDetailModal } from './components/WordDetailModal';

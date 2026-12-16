@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# DeutschLex
 
-# Run and deploy your AI Studio app
+A German learning app: dictionary with der/die/das, CEFR levels, declension and conjugation tables, flashcards, an article trainer and audio pronunciation.
 
-This contains everything you need to run your app locally.
+Originally built in Google AI Studio, now maintained here.
 
-View your app in AI Studio: https://ai.studio/apps/5de44b98-7210-4dcd-a4ea-8cbffc8a0f5d
+## Run locally
 
-## Run Locally
+Requires Node.js 20+.
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+cp .env.example .env   # then add your GEMINI_API_KEY
+npm run dev            # http://localhost:3000
+```
 
+## Production
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm run build
+NODE_ENV=production npm start
+```
+
+The Express server serves the built app from `dist/` and three API routes that need `GEMINI_API_KEY`:
+
+- `POST /api/dictionary/lookup` AI dictionary entry for a word
+- `POST /api/dictionary/explain-grammar` AI grammar tables
+- `GET /api/dictionary/audio` Gemini text-to-speech (the browser voice is used as a fallback)
+
+Without a key the app still runs on the built-in word list, and audio falls back to the browser voice.
+
+## Known issues
+
+- The rule-based conjugator in `src/utils/germanGrammar.ts` gets some verbs wrong (imperatives like "hilf!", separable strong verbs like "einladen", reflexive word order).
+- The built-in word list has only 75 entries.
+- Progress is stored in the browser (localStorage) only.
