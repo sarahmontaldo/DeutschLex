@@ -71,6 +71,12 @@ export function getPartOfSpeechInfo(pos: string): { label: string; germanLabel: 
       return { label: 'Adverb', germanLabel: 'Adverb', bg: 'bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/40 dark:text-purple-300 dark:border-purple-800' };
     case 'preposition':
       return { label: 'Preposition', germanLabel: 'Präposition', bg: 'bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/40 dark:text-sky-300 dark:border-sky-800' };
+    case 'conjunction':
+      return { label: 'Conjunction', germanLabel: 'Konjunktion', bg: 'bg-orange-50 text-orange-700 border-orange-200 dark:bg-orange-950/40 dark:text-orange-300 dark:border-orange-800' };
+    case 'pronoun':
+      return { label: 'Pronoun', germanLabel: 'Pronomen', bg: 'bg-lime-50 text-lime-800 border-lime-200 dark:bg-lime-950/40 dark:text-lime-300 dark:border-lime-800' };
+    case 'numeral':
+      return { label: 'Number', germanLabel: 'Zahlwort', bg: 'bg-cyan-50 text-cyan-800 border-cyan-200 dark:bg-cyan-950/40 dark:text-cyan-300 dark:border-cyan-800' };
     case 'idiom':
       return { label: 'Idiom', germanLabel: 'Redewendung', bg: 'bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/40 dark:text-rose-300 dark:border-rose-800' };
     case 'expression':

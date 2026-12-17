@@ -1,0 +1,94 @@
+# A1 verbs: infinitive|er/sie/es present|Präteritum|Partizip II|aux h/s|english|cat|example|translation
+sein|ist|war|gewesen|s|to be|ge|Ich bin müde.|I am tired.
+haben|hat|hatte|gehabt|h|to have|ge|Wir haben zwei Kinder.|We have two children.
+werden|wird|wurde|geworden|s|to become; to get|ge|Es wird kalt.|It's getting cold.
+können|kann|konnte|gekonnt|h|can; to be able to|ge|Kannst du mir helfen?|Can you help me?
+müssen|muss|musste|gemusst|h|must; to have to|ge|Ich muss jetzt gehen.|I have to go now.
+wollen|will|wollte|gewollt|h|to want|ge|Wir wollen ans Meer fahren.|We want to go to the seaside.
+mögen|mag|mochte|gemocht|h|to like|ef|Ich mag keinen Fisch.|I don't like fish.
+dürfen|darf|durfte|gedurft|h|may; to be allowed to|ge|Darf ich hier rauchen?|May I smoke here?
+sollen|soll|sollte|gesollt|h|should; to be supposed to|ge|Du sollst mehr Wasser trinken.|You're supposed to drink more water.
+wissen|weiß|wusste|gewusst|h|to know (a fact)|ge|Ich weiß es nicht.|I don't know.
+kennen|kennt|kannte|gekannt|h|to know (be familiar with)|ge|Kennst du meinen Bruder?|Do you know my brother?
+gehen|geht|ging|gegangen|s|to go; to walk|dl|Ich gehe nach Hause.|I'm going home.
+kommen|kommt|kam|gekommen|s|to come|dl|Woher kommst du?|Where are you from?
+fahren|fährt|fuhr|gefahren|s|to go (by vehicle); to drive|tp|Wir fahren mit dem Zug nach Köln.|We're going to Cologne by train.
+fliegen|fliegt|flog|geflogen|s|to fly|tp|Im Sommer fliegen wir nach Spanien.|In summer we're flying to Spain.
+laufen|läuft|lief|gelaufen|s|to run; to walk|dl|Er läuft jeden Morgen im Park.|He runs in the park every morning.
+machen|macht|machte|gemacht|h|to do; to make|dl|Was machst du heute?|What are you doing today?
+sagen|sagt|sagte|gesagt|h|to say; to tell|co|Was hat er gesagt?|What did he say?
+fragen|fragt|fragte|gefragt|h|to ask|co|Darf ich Sie etwas fragen?|May I ask you something?
+antworten|antwortet|antwortete|geantwortet|h|to answer; to reply|co|Bitte antworten Sie schnell.|Please reply quickly.
+heißen|heißt|hieß|geheißen|h|to be called|co|Wie heißt du?|What's your name?
+wohnen|wohnt|wohnte|gewohnt|h|to live (reside)|hl|Ich wohne in Berlin.|I live in Berlin.
+leben|lebt|lebte|gelebt|h|to live; to be alive|dl|Meine Eltern leben auf dem Land.|My parents live in the countryside.
+arbeiten|arbeitet|arbeitete|gearbeitet|h|to work|wo|Sie arbeitet als Ärztin.|She works as a doctor.
+lernen|lernt|lernte|gelernt|h|to learn; to study|sl|Ich lerne Deutsch.|I'm learning German.
+studieren|studiert|studierte|studiert|h|to study (at university)|sl|Er studiert Medizin in Wien.|He studies medicine in Vienna.
+lesen|liest|las|gelesen|h|to read|sl|Sie liest gern Krimis.|She likes reading crime novels.
+schreiben|schreibt|schrieb|geschrieben|h|to write|co|Ich schreibe eine E-Mail.|I'm writing an email.
+hören|hört|hörte|gehört|h|to hear; to listen|co|Hörst du das?|Do you hear that?
+sehen|sieht|sah|gesehen|h|to see|dl|Ich sehe dich morgen.|I'll see you tomorrow.
+essen|isst|aß|gegessen|h|to eat|fd|Was isst du gern?|What do you like to eat?
+trinken|trinkt|trank|getrunken|h|to drink|fd|Ich trinke keinen Alkohol.|I don't drink alcohol.
+schlafen|schläft|schlief|geschlafen|h|to sleep|dl|Das Baby schläft schon.|The baby is already asleep.
+kaufen|kauft|kaufte|gekauft|h|to buy|sm|Ich kaufe Brot und Milch.|I'm buying bread and milk.
+bezahlen|bezahlt|bezahlte|bezahlt|h|to pay|sm|Kann ich mit Karte bezahlen?|Can I pay by card?
+kosten|kostet|kostete|gekostet|h|to cost|sm|Wie viel kostet das?|How much does that cost?
+brauchen|braucht|brauchte|gebraucht|h|to need|dl|Ich brauche einen Stift.|I need a pen.
+nehmen|nimmt|nahm|genommen|h|to take|dl|Ich nehme die Suppe.|I'll have the soup.
+geben|gibt|gab|gegeben|h|to give|dl|Kannst du mir das Salz geben?|Can you give me the salt?
+finden|findet|fand|gefunden|h|to find; to think (opinion)|dl|Ich finde den Film gut.|I think the film is good.
+suchen|sucht|suchte|gesucht|h|to look for; to search|dl|Ich suche meinen Schlüssel.|I'm looking for my key.
+spielen|spielt|spielte|gespielt|h|to play|lh|Die Kinder spielen im Garten.|The children are playing in the garden.
+kochen|kocht|kochte|gekocht|h|to cook|fd|Heute koche ich Nudeln.|Today I'm cooking pasta.
+lieben|liebt|liebte|geliebt|h|to love|ef|Ich liebe dich.|I love you.
+helfen|hilft|half|geholfen|h|to help (+ dative)|dl|Kann ich Ihnen helfen?|Can I help you?
+bleiben|bleibt|blieb|geblieben|s|to stay; to remain|dl|Ich bleibe heute zu Hause.|I'm staying at home today.
+stehen|steht|stand|gestanden|h|to stand|dl|Der Bus steht an der Haltestelle.|The bus is standing at the stop.
+liegen|liegt|lag|gelegen|h|to lie; to be located|dl|Das Buch liegt auf dem Tisch.|The book is lying on the table.
+sitzen|sitzt|saß|gesessen|h|to sit|dl|Wir sitzen im Garten.|We're sitting in the garden.
+öffnen|öffnet|öffnete|geöffnet|h|to open|dl|Die Bank öffnet um neun Uhr.|The bank opens at nine o'clock.
+schließen|schließt|schloss|geschlossen|h|to close; to shut|dl|Bitte schließen Sie die Tür.|Please close the door.
+beginnen|beginnt|begann|begonnen|h|to begin; to start|tc|Der Unterricht beginnt um acht.|Class starts at eight.
+bringen|bringt|brachte|gebracht|h|to bring; to take (somewhere)|dl|Ich bringe die Kinder zur Schule.|I take the children to school.
+denken|denkt|dachte|gedacht|h|to think|ef|Ich denke oft an dich.|I often think of you.
+glauben|glaubt|glaubte|geglaubt|h|to believe; to think|ef|Ich glaube, er kommt nicht.|I think he isn't coming.
+zeigen|zeigt|zeigte|gezeigt|h|to show|dl|Zeig mir bitte deine Fotos.|Please show me your photos.
+warten|wartet|wartete|gewartet|h|to wait|dl|Ich warte auf den Bus.|I'm waiting for the bus.
+reisen|reist|reiste|gereist|s|to travel|tp|Sie reist gern allein.|She likes travelling alone.
+schwimmen|schwimmt|schwamm|geschwommen|s|to swim|lh|Im Sommer schwimmen wir im See.|In summer we swim in the lake.
+tanzen|tanzt|tanzte|getanzt|h|to dance|lh|Tanzt du gern?|Do you like dancing?
+singen|singt|sang|gesungen|h|to sing|lh|Sie singt in einem Chor.|She sings in a choir.
+besuchen|besucht|besuchte|besucht|h|to visit|fp|Am Wochenende besuche ich meine Eltern.|At the weekend I'm visiting my parents.
+buchstabieren|buchstabiert|buchstabierte|buchstabiert|h|to spell|co|Können Sie das bitte buchstabieren?|Can you spell that, please?
+wiederholen|wiederholt|wiederholte|wiederholt|h|to repeat|co|Können Sie das bitte wiederholen?|Could you repeat that, please?
+erklären|erklärt|erklärte|erklärt|h|to explain|sl|Die Lehrerin erklärt das Wort.|The teacher explains the word.
+verkaufen|verkauft|verkaufte|verkauft|h|to sell|sm|Er verkauft sein altes Auto.|He's selling his old car.
+vergessen|vergisst|vergaß|vergessen|h|to forget|dl|Ich habe deinen Namen vergessen.|I've forgotten your name.
+bekommen|bekommt|bekam|bekommen|h|to get; to receive|dl|Ich bekomme viele E-Mails.|I get a lot of emails.
+gehören|gehört|gehörte|gehört|h|to belong (to)|dl|Wem gehört die Tasche?|Whose bag is this?
+mieten|mietet|mietete|gemietet|h|to rent|hl|Wir mieten eine Wohnung in der Stadt.|We're renting a flat in town.
+duschen|duscht|duschte|geduscht|h|to shower|dl|Ich dusche jeden Morgen.|I shower every morning.
+telefonieren|telefoniert|telefonierte|telefoniert|h|to talk on the phone|co|Sie telefoniert mit ihrer Mutter.|She's on the phone with her mother.
+regnen|regnet|regnete|geregnet|h|to rain|nw|Es regnet schon den ganzen Tag.|It's been raining all day.
+lachen|lacht|lachte|gelacht|h|to laugh|ef|Wir haben viel gelacht.|We laughed a lot.
+# separable
+anrufen|ruft an|rief an|angerufen|h|to call (on the phone)|co|Ich rufe dich morgen an.|I'll call you tomorrow.
+ankommen|kommt an|kam an|angekommen|s|to arrive|tp|Der Zug kommt um acht Uhr an.|The train arrives at eight o'clock.
+abfahren|fährt ab|fuhr ab|abgefahren|s|to depart; to leave|tp|Der Bus fährt in fünf Minuten ab.|The bus leaves in five minutes.
+einkaufen|kauft ein|kaufte ein|eingekauft|h|to go shopping; to buy groceries|sm|Ich kaufe am Samstag ein.|I do the shopping on Saturday.
+mitkommen|kommt mit|kam mit|mitgekommen|s|to come along|dl|Kommst du mit ins Kino?|Are you coming to the cinema with us?
+anfangen|fängt an|fing an|angefangen|h|to start; to begin|tc|Der Film fängt um acht an.|The film starts at eight.
+aufhören|hört auf|hörte auf|aufgehört|h|to stop; to end|tc|Hör auf!|Stop it!
+einladen|lädt ein|lud ein|eingeladen|h|to invite|lh|Ich lade dich zum Essen ein.|I'm inviting you for a meal.
+fernsehen|sieht fern|sah fern|ferngesehen|h|to watch TV|lh|Am Abend sehe ich fern.|In the evening I watch TV.
+ausfüllen|füllt aus|füllte aus|ausgefüllt|h|to fill in; to fill out (a form)|wo|Füllen Sie bitte das Formular aus.|Please fill in the form.
+ankreuzen|kreuzt an|kreuzte an|angekreuzt|h|to tick; to mark with a cross|sl|Kreuzen Sie die richtige Antwort an.|Tick the correct answer.
+aufmachen|macht auf|machte auf|aufgemacht|h|to open|dl|Mach bitte das Fenster auf.|Please open the window.
+zumachen|macht zu|machte zu|zugemacht|h|to close|dl|Mach bitte die Tür zu.|Please close the door.
+einsteigen|steigt ein|stieg ein|eingestiegen|s|to get on; to get in (vehicle)|tp|Bitte schnell einsteigen!|Please get on quickly!
+aussteigen|steigt aus|stieg aus|ausgestiegen|s|to get off; to get out (vehicle)|tp|Wir müssen an der nächsten Haltestelle aussteigen.|We have to get off at the next stop.
+umsteigen|steigt um|stieg um|umgestiegen|s|to change (trains, buses)|tp|In Frankfurt müssen Sie umsteigen.|You have to change in Frankfurt.
+abholen|holt ab|holte ab|abgeholt|h|to pick up; to collect|tp|Ich hole dich am Bahnhof ab.|I'll pick you up at the station.
+aussehen|sieht aus|sah aus|ausgesehen|h|to look; to appear|dq|Du siehst heute müde aus.|You look tired today.

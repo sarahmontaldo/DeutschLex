@@ -1,0 +1,277 @@
+# A1 nouns: article|Singular|Plural|english|cat|German example|English example
+# Family & people
+der|Mann|Männer|man; husband|fp|Der Mann dort ist mein Nachbar.|The man over there is my neighbour.
+die|Frau|Frauen|woman; wife; Mrs|fp|Frau Schmidt arbeitet in einer Bank.|Mrs Schmidt works in a bank.
+der|Vater|Väter|father|fp|Mein Vater kocht sehr gern.|My father really likes cooking.
+die|Mutter|Mütter|mother|fp|Meine Mutter wohnt in Hamburg.|My mother lives in Hamburg.
+der|Sohn|Söhne|son|fp|Ihr Sohn ist zehn Jahre alt.|Her son is ten years old.
+die|Tochter|Töchter|daughter|fp|Unsere Tochter geht in die Schule.|Our daughter goes to school.
+der|Bruder|Brüder|brother|fp|Hast du einen Bruder?|Do you have a brother?
+die|Schwester|Schwestern|sister|fp|Meine Schwester heißt Anna.|My sister is called Anna.
+die|Familie|Familien|family|fp|Meine Familie ist groß.|My family is big.
+der|Freund|Freunde|friend; boyfriend|fp|Ich gehe heute mit einem Freund ins Kino.|I'm going to the cinema with a friend today.
+die|Freundin|Freundinnen|friend (female); girlfriend|fp|Meine Freundin kommt aus Spanien.|My friend comes from Spain.
+das|Baby|Babys|baby|fp|Das Baby schläft.|The baby is sleeping.
+der|Junge|Jungen|boy|fp|Der Junge spielt Fußball.|The boy is playing football.
+das|Mädchen|Mädchen|girl|fp|Das Mädchen liest ein Buch.|The girl is reading a book.
+die|Oma|Omas|grandma|fp|Am Sonntag besuchen wir die Oma.|On Sunday we visit grandma.
+der|Opa|Opas|grandpa|fp|Mein Opa ist 80 Jahre alt.|My grandpa is 80 years old.
+der|Mensch|Menschen|human being; person|fp|Hier wohnen viele Menschen.|Many people live here.
+die|Person|Personen|person|fp|Ein Tisch für zwei Personen, bitte.|A table for two, please.
+der|Name|Namen|name|fp|Wie ist Ihr Name?|What is your name?
+der|Vorname|Vornamen|first name|fp|Mein Vorname ist Lukas.|My first name is Lukas.
+der|Nachname|Nachnamen|surname; last name|fp|Wie schreibt man Ihren Nachnamen?|How do you spell your surname?
+der|Herr|Herren|gentleman; Mr|fp|Herr Müller ist nicht da.|Mr Müller isn't here.
+der|Nachbar|Nachbarn|neighbour|fp|Unser Nachbar ist sehr nett.|Our neighbour is very nice.
+# Home
+die|Wohnung|Wohnungen|apartment; flat|hl|Die Wohnung hat drei Zimmer.|The flat has three rooms.
+das|Zimmer|Zimmer|room|hl|Mein Zimmer ist klein, aber hell.|My room is small but bright.
+die|Küche|Küchen|kitchen|hl|Wir essen in der Küche.|We eat in the kitchen.
+das|Bad|Bäder|bathroom; bath|hl|Das Bad ist neben dem Schlafzimmer.|The bathroom is next to the bedroom.
+das|Schlafzimmer|Schlafzimmer|bedroom|hl|Das Schlafzimmer ist sehr ruhig.|The bedroom is very quiet.
+das|Wohnzimmer|Wohnzimmer|living room|hl|Im Wohnzimmer steht ein großes Sofa.|There is a big sofa in the living room.
+das|Bett|Betten|bed|hl|Das Bett ist zu kurz für mich.|The bed is too short for me.
+der|Schrank|Schränke|cupboard; wardrobe|hl|Die Gläser sind im Schrank.|The glasses are in the cupboard.
+das|Sofa|Sofas|sofa|hl|Die Katze schläft auf dem Sofa.|The cat is sleeping on the sofa.
+die|Lampe|Lampen|lamp|hl|Die Lampe ist kaputt.|The lamp is broken.
+das|Fenster|Fenster|window|hl|Kannst du bitte das Fenster öffnen?|Can you open the window, please?
+die|Tür|Türen|door|hl|Bitte mach die Tür zu.|Please close the door.
+der|Garten|Gärten|garden|hl|Die Kinder spielen im Garten.|The children are playing in the garden.
+der|Balkon|Balkone|balcony|hl|Im Sommer frühstücken wir auf dem Balkon.|In summer we have breakfast on the balcony.
+die|Adresse|Adressen|address|dl|Wie ist deine Adresse?|What's your address?
+die|Straße|Straßen|street; road|tp|Ich wohne in der Goethestraße.|I live on Goethestraße.
+die|Hausnummer|Hausnummern|house number|dl|Welche Hausnummer hat das Haus?|What number is the house?
+# Food & drink
+das|Essen|Essen|food; meal|fd|Das Essen ist fertig!|The food is ready!
+das|Getränk|Getränke|drink; beverage|fd|Welches Getränk möchten Sie?|Which drink would you like?
+der|Tee|Tees|tea|fd|Ich trinke morgens Tee.|I drink tea in the morning.
+die|Milch|-|milk|fd|Die Milch ist im Kühlschrank.|The milk is in the fridge.
+der|Saft|Säfte|juice|fd|Ein Glas Saft, bitte.|A glass of juice, please.
+das|Bier|Biere|beer|fd|Zwei Bier, bitte!|Two beers, please!
+der|Wein|Weine|wine|fd|Möchtest du Rotwein oder Weißwein?|Would you like red wine or white wine?
+das|Ei|Eier|egg|fd|Ich esse zum Frühstück ein Ei.|I eat an egg for breakfast.
+der|Käse|-|cheese|fd|Ich kaufe 200 Gramm Käse.|I'm buying 200 grams of cheese.
+die|Butter|-|butter|fd|Die Butter ist alle.|The butter is all gone.
+die|Wurst|Würste|sausage; cold cuts|fd|In Berlin isst man gern Currywurst.|In Berlin people like eating currywurst.
+das|Fleisch|-|meat|fd|Ich esse kein Fleisch.|I don't eat meat.
+der|Fisch|Fische|fish|fd|Heute gibt es Fisch mit Reis.|Today there is fish with rice.
+das|Hähnchen|Hähnchen|chicken (food)|fd|Ich nehme das Hähnchen mit Salat.|I'll have the chicken with salad.
+der|Reis|-|rice|fd|Der Reis ist noch nicht fertig.|The rice isn't ready yet.
+die|Nudel|Nudeln|noodle; pasta|fd|Die Kinder essen gern Nudeln.|The children like eating pasta.
+die|Kartoffel|Kartoffeln|potato|fd|Ein Kilo Kartoffeln, bitte.|A kilo of potatoes, please.
+das|Gemüse|-|vegetables|fd|Gemüse ist gesund.|Vegetables are healthy.
+das|Obst|-|fruit|fd|Auf dem Markt kaufe ich Obst.|I buy fruit at the market.
+die|Banane|Bananen|banana|fd|Die Bananen sind noch grün.|The bananas are still green.
+die|Orange|Orangen|orange|fd|Ich presse zwei Orangen aus.|I'm squeezing two oranges.
+die|Tomate|Tomaten|tomato|fd|Die Tomaten kommen aus Italien.|The tomatoes come from Italy.
+der|Salat|Salate|salad; lettuce|fd|Ich nehme einen kleinen Salat.|I'll have a small salad.
+die|Suppe|Suppen|soup|fd|Die Suppe ist zu heiß.|The soup is too hot.
+der|Kuchen|Kuchen|cake|fd|Oma backt am Sonntag einen Kuchen.|Grandma bakes a cake on Sunday.
+das|Brötchen|Brötchen|bread roll|fd|Ich hole morgens frische Brötchen.|I get fresh rolls in the morning.
+der|Zucker|-|sugar|fd|Nimmst du Zucker in den Kaffee?|Do you take sugar in your coffee?
+das|Salz|-|salt|fd|Die Suppe braucht noch Salz.|The soup needs more salt.
+das|Mittagessen|Mittagessen|lunch|fd|Das Mittagessen ist um zwölf Uhr.|Lunch is at twelve o'clock.
+das|Abendessen|Abendessen|dinner; supper|fd|Was gibt es zum Abendessen?|What's for dinner?
+das|Restaurant|Restaurants|restaurant|fd|Das Restaurant ist heute geschlossen.|The restaurant is closed today.
+die|Speisekarte|Speisekarten|menu|fd|Die Speisekarte, bitte.|The menu, please.
+die|Flasche|Flaschen|bottle|fd|Ich kaufe eine Flasche Wasser.|I'm buying a bottle of water.
+das|Glas|Gläser|glass; jar|fd|Ein Glas Wasser, bitte.|A glass of water, please.
+die|Tasse|Tassen|cup|fd|Möchtest du eine Tasse Kaffee?|Would you like a cup of coffee?
+der|Hunger|-|hunger|fd|Ich habe Hunger.|I'm hungry.
+der|Durst|-|thirst|fd|Hast du Durst?|Are you thirsty?
+die|Schokolade|Schokoladen|chocolate|fd|Die Schokolade ist sehr süß.|The chocolate is very sweet.
+das|Eis|-|ice cream; ice|fd|Im Sommer essen wir viel Eis.|In summer we eat a lot of ice cream.
+# Travel & places
+der|Zug|Züge|train|tp|Der Zug hat zehn Minuten Verspätung.|The train is ten minutes late.
+der|Bus|Busse|bus|tp|Der Bus kommt gleich.|The bus is coming soon.
+die|Bahn|Bahnen|train; railway; tram|tp|Ich fahre mit der Bahn zur Arbeit.|I take the train to work.
+die|U-Bahn|U-Bahnen|underground; subway|tp|Die U-Bahn fährt alle fünf Minuten.|The underground runs every five minutes.
+das|Taxi|Taxis|taxi|tp|Wir nehmen ein Taxi zum Hotel.|We're taking a taxi to the hotel.
+das|Flugzeug|Flugzeuge|aeroplane; airplane|tp|Das Flugzeug landet um 14 Uhr.|The plane lands at 2 pm.
+der|Flug|Flüge|flight|tp|Der Flug nach Wien dauert eine Stunde.|The flight to Vienna takes an hour.
+die|Fahrkarte|Fahrkarten|ticket (for travel)|tp|Wo kann ich eine Fahrkarte kaufen?|Where can I buy a ticket?
+das|Ticket|Tickets|ticket|tp|Hast du die Tickets für das Konzert?|Do you have the tickets for the concert?
+der|Platz|Plätze|square; seat; space|tp|Ist dieser Platz frei?|Is this seat free?
+die|Haltestelle|Haltestellen|stop (bus, tram)|tp|Die Haltestelle ist direkt vor dem Haus.|The stop is right in front of the house.
+das|Gleis|Gleise|platform; track|tp|Der Zug fährt von Gleis drei ab.|The train departs from platform three.
+die|Ankunft|Ankünfte|arrival|tp|Die Ankunft ist um 18 Uhr.|Arrival is at 6 pm.
+die|Abfahrt|Abfahrten|departure|tp|Die Abfahrt ist um 9:15 Uhr.|Departure is at 9:15.
+der|Koffer|Koffer|suitcase|tp|Mein Koffer ist sehr schwer.|My suitcase is very heavy.
+der|Pass|Pässe|passport|tp|Vergiss deinen Pass nicht!|Don't forget your passport!
+das|Hotel|Hotels|hotel|tp|Das Hotel liegt im Zentrum.|The hotel is in the centre.
+die|Reise|Reisen|trip; journey|tp|Gute Reise!|Have a good trip!
+der|Urlaub|Urlaube|holiday; vacation|tp|Im August machen wir Urlaub.|We're going on holiday in August.
+das|Land|Länder|country; countryside|tp|Aus welchem Land kommst du?|Which country are you from?
+das|Zentrum|Zentren|centre; city centre|tp|Wie komme ich ins Zentrum?|How do I get to the centre?
+die|Kirche|Kirchen|church|tp|Die Kirche ist sehr alt.|The church is very old.
+das|Museum|Museen|museum|tp|Am Montag ist das Museum geschlossen.|The museum is closed on Mondays.
+der|Park|Parks|park|tp|Wir gehen im Park spazieren.|We're going for a walk in the park.
+der|Weg|Wege|way; path|tp|Können Sie mir den Weg zeigen?|Can you show me the way?
+die|Ecke|Ecken|corner|tp|Die Bäckerei ist gleich um die Ecke.|The bakery is just around the corner.
+der|Eingang|Eingänge|entrance|tp|Wo ist der Eingang?|Where is the entrance?
+der|Ausgang|Ausgänge|exit|tp|Der Ausgang ist links.|The exit is on the left.
+die|Information|Informationen|information; information desk|tp|Fragen Sie bitte an der Information.|Please ask at the information desk.
+der|Stadtplan|Stadtpläne|city map|tp|Haben Sie einen Stadtplan?|Do you have a city map?
+das|Meer|Meere|sea|nw|Im Sommer fahren wir ans Meer.|In summer we go to the seaside.
+der|Berg|Berge|mountain|nw|Die Berge sind im Winter weiß.|The mountains are white in winter.
+# Shopping & money
+der|Supermarkt|Supermärkte|supermarket|sm|Der Supermarkt ist bis 22 Uhr offen.|The supermarket is open until 10 pm.
+das|Geschäft|Geschäfte|shop; business|sm|Die Geschäfte sind am Sonntag zu.|The shops are closed on Sunday.
+der|Markt|Märkte|market|sm|Samstags gehe ich auf den Markt.|On Saturdays I go to the market.
+die|Bäckerei|Bäckereien|bakery|sm|Die Bäckerei öffnet um sechs Uhr.|The bakery opens at six o'clock.
+die|Bank|Banken|bank (money)|sm|Ich muss noch zur Bank.|I still have to go to the bank.
+die|Post|-|post office; mail|sm|Ist heute Post für mich da?|Is there any mail for me today?
+der|Preis|Preise|price|sm|Der Preis ist zu hoch.|The price is too high.
+die|Kasse|Kassen|checkout; till|sm|Bitte bezahlen Sie an der Kasse.|Please pay at the checkout.
+das|Angebot|Angebote|offer; special offer|sm|Die Äpfel sind heute im Angebot.|The apples are on special offer today.
+die|Größe|Größen|size|sm|Haben Sie die Jacke in Größe 40?|Do you have the jacket in size 40?
+die|Tasche|Taschen|bag; pocket|sm|Meine Tasche ist zu klein.|My bag is too small.
+die|Karte|Karten|card; ticket; map|sm|Kann ich mit Karte bezahlen?|Can I pay by card?
+# Time & calendar
+der|Tag|Tage|day|tc|Ich arbeite acht Stunden am Tag.|I work eight hours a day.
+die|Woche|Wochen|week|tc|Nächste Woche habe ich Urlaub.|I'm on holiday next week.
+der|Monat|Monate|month|tc|Der Kurs dauert drei Monate.|The course lasts three months.
+das|Jahr|Jahre|year|tc|Ich lerne seit einem Jahr Deutsch.|I've been learning German for a year.
+die|Stunde|Stunden|hour; lesson|tc|Der Film dauert zwei Stunden.|The film lasts two hours.
+die|Minute|Minuten|minute|tc|Warte bitte fünf Minuten.|Please wait five minutes.
+die|Uhr|Uhren|clock; watch; o'clock|tc|Es ist drei Uhr.|It's three o'clock.
+der|Morgen|Morgen|morning|tc|Am Morgen trinke ich Kaffee.|In the morning I drink coffee.
+der|Vormittag|Vormittage|morning (before noon)|tc|Am Vormittag bin ich im Büro.|In the morning I'm at the office.
+der|Mittag|Mittage|midday; noon|tc|Zu Mittag esse ich in der Kantine.|At lunchtime I eat in the canteen.
+der|Nachmittag|Nachmittage|afternoon|tc|Am Nachmittag habe ich frei.|I'm free in the afternoon.
+der|Abend|Abende|evening|tc|Am Abend sehe ich fern.|In the evening I watch TV.
+die|Nacht|Nächte|night|tc|Gute Nacht!|Good night!
+das|Wochenende|Wochenenden|weekend|tc|Was machst du am Wochenende?|What are you doing at the weekend?
+der|Montag|Montage|Monday|tc|Am Montag beginnt der Kurs.|The course starts on Monday.
+der|Dienstag|Dienstage|Tuesday|tc|Am Dienstag habe ich einen Termin.|I have an appointment on Tuesday.
+der|Mittwoch|Mittwoche|Wednesday|tc|Am Mittwoch gehe ich schwimmen.|On Wednesday I go swimming.
+der|Donnerstag|Donnerstage|Thursday|tc|Am Donnerstag arbeite ich lange.|On Thursday I work late.
+der|Freitag|Freitage|Friday|tc|Am Freitag gehen wir tanzen.|On Friday we're going dancing.
+der|Samstag|Samstage|Saturday|tc|Am Samstag kaufe ich ein.|On Saturday I do the shopping.
+der|Sonntag|Sonntage|Sunday|tc|Am Sonntag schlafe ich lange.|On Sunday I sleep in.
+der|Januar|-|January|tc|Im Januar ist es sehr kalt.|It's very cold in January.
+der|Februar|-|February|tc|Mein Geburtstag ist im Februar.|My birthday is in February.
+der|März|-|March|tc|Im März beginnt der Frühling.|Spring begins in March.
+der|April|-|April|tc|Im April regnet es oft.|It often rains in April.
+der|Mai|-|May|tc|Im Mai blühen die Bäume.|The trees blossom in May.
+der|Juni|-|June|tc|Im Juni sind die Tage lang.|The days are long in June.
+der|Juli|-|July|tc|Im Juli fahren wir in den Urlaub.|We go on holiday in July.
+der|August|-|August|tc|Der August ist oft sehr heiß.|August is often very hot.
+der|September|-|September|tc|Im September beginnt die Schule.|School starts in September.
+der|Oktober|-|October|tc|Im Oktober ist das Oktoberfest.|The Oktoberfest is in October.
+der|November|-|November|tc|Der November ist grau und nass.|November is grey and wet.
+der|Dezember|-|December|tc|Im Dezember feiern wir Weihnachten.|In December we celebrate Christmas.
+der|Frühling|Frühlinge|spring|tc|Im Frühling wird es wärmer.|It gets warmer in spring.
+der|Sommer|Sommer|summer|tc|Der Sommer war sehr heiß.|The summer was very hot.
+der|Herbst|Herbste|autumn; fall|tc|Im Herbst fallen die Blätter.|In autumn the leaves fall.
+der|Winter|Winter|winter|tc|Im Winter fahren wir Ski.|In winter we go skiing.
+das|Datum|Daten|date (calendar)|tc|Welches Datum ist heute?|What's the date today?
+der|Termin|Termine|appointment|tc|Ich habe morgen einen Termin beim Arzt.|I have a doctor's appointment tomorrow.
+der|Geburtstag|Geburtstage|birthday|tc|Herzlichen Glückwunsch zum Geburtstag!|Happy birthday!
+die|Pause|Pausen|break; pause|tc|Wir machen zehn Minuten Pause.|We're taking a ten-minute break.
+die|Party|Partys|party|lh|Am Samstag mache ich eine Party.|I'm having a party on Saturday.
+# Work
+die|Arbeit|Arbeiten|work; job|wo|Ich fahre mit dem Rad zur Arbeit.|I cycle to work.
+der|Beruf|Berufe|profession; occupation|wo|Was sind Sie von Beruf?|What do you do for a living?
+die|Firma|Firmen|company; firm|wo|Die Firma hat 50 Mitarbeiter.|The company has 50 employees.
+das|Büro|Büros|office|wo|Ich bin bis fünf Uhr im Büro.|I'm in the office until five.
+der|Chef|Chefs|boss|wo|Mein Chef ist heute nicht da.|My boss isn't here today.
+der|Kollege|Kollegen|colleague (male)|wo|Mein Kollege hilft mir.|My colleague helps me.
+die|Kollegin|Kolleginnen|colleague (female)|wo|Meine Kollegin ist im Urlaub.|My colleague is on holiday.
+der|Computer|Computer|computer|wo|Der Computer ist zu langsam.|The computer is too slow.
+das|Formular|Formulare|form (document)|wo|Bitte füllen Sie das Formular aus.|Please fill in the form.
+der|Job|Jobs|job|wo|Sie sucht einen neuen Job.|She's looking for a new job.
+der|Arzt|Ärzte|doctor (male)|hb|Ich muss zum Arzt.|I have to go to the doctor.
+die|Ärztin|Ärztinnen|doctor (female)|hb|Die Ärztin ist sehr freundlich.|The doctor is very friendly.
+der|Verkäufer|Verkäufer|salesperson; shop assistant (male)|wo|Der Verkäufer hilft mir.|The shop assistant helps me.
+# School & learning
+die|Schule|Schulen|school|sl|Die Kinder gehen zur Schule.|The children go to school.
+der|Kurs|Kurse|course; class|sl|Der Deutschkurs beginnt um neun.|The German course starts at nine.
+der|Lehrer|Lehrer|teacher (male)|sl|Unser Lehrer kommt aus Berlin.|Our teacher is from Berlin.
+die|Lehrerin|Lehrerinnen|teacher (female)|sl|Die Lehrerin erklärt die Grammatik.|The teacher explains the grammar.
+der|Student|Studenten|student (male, university)|sl|Er ist Student in München.|He's a student in Munich.
+die|Studentin|Studentinnen|student (female, university)|sl|Sie ist Studentin und arbeitet am Wochenende.|She is a student and works at weekends.
+der|Schüler|Schüler|pupil; school student|sl|Die Schüler haben heute frei.|The pupils have the day off today.
+die|Sprache|Sprachen|language|sl|Welche Sprachen sprechen Sie?|Which languages do you speak?
+das|Wort|Wörter|word|sl|Dieses Wort kenne ich nicht.|I don't know this word.
+der|Satz|Sätze|sentence|sl|Lesen Sie bitte den Satz.|Please read the sentence.
+die|Frage|Fragen|question|sl|Ich habe eine Frage.|I have a question.
+die|Antwort|Antworten|answer|sl|Die Antwort ist richtig.|The answer is correct.
+die|Prüfung|Prüfungen|exam; test|sl|Morgen habe ich eine Prüfung.|I have an exam tomorrow.
+der|Test|Tests|test|sl|Der Test war leicht.|The test was easy.
+das|Heft|Hefte|exercise book; notebook|sl|Schreibt die Wörter ins Heft.|Write the words in your exercise books.
+das|Papier|-|paper|sl|Hast du ein Blatt Papier?|Do you have a sheet of paper?
+der|Bleistift|Bleistifte|pencil|sl|Kann ich deinen Bleistift haben?|Can I have your pencil?
+die|Seite|Seiten|page; side|sl|Öffnen Sie das Buch auf Seite 12.|Open the book at page 12.
+der|Buchstabe|Buchstaben|letter (of the alphabet)|sl|Das deutsche Alphabet hat 26 Buchstaben.|The German alphabet has 26 letters.
+die|Hausaufgabe|Hausaufgaben|homework|sl|Hast du die Hausaufgaben gemacht?|Have you done your homework?
+die|Klasse|Klassen|class; school year|sl|Mein Sohn ist in der dritten Klasse.|My son is in third grade.
+# Communication
+das|Telefon|Telefone|telephone|co|Das Telefon klingelt.|The phone is ringing.
+das|Handy|Handys|mobile phone|co|Mein Handy ist leer.|My phone battery is dead.
+die|Nummer|Nummern|number|co|Wie ist deine Nummer?|What's your number?
+die|Telefonnummer|Telefonnummern|phone number|co|Kannst du mir deine Telefonnummer geben?|Can you give me your phone number?
+die|E-Mail|E-Mails|email|co|Ich schreibe dir eine E-Mail.|I'll write you an email.
+der|Brief|Briefe|letter (mail)|co|Ich habe einen Brief von der Bank bekommen.|I got a letter from the bank.
+das|Internet|-|internet|co|Hier gibt es kein Internet.|There's no internet here.
+die|Entschuldigung|Entschuldigungen|excuse me; apology|co|Entschuldigung, wo ist der Bahnhof?|Excuse me, where is the station?
+der|Gruß|Grüße|greeting; regards|co|Viele Grüße aus Berlin!|Best wishes from Berlin!
+die|Hilfe|-|help|co|Danke für deine Hilfe!|Thanks for your help!
+das|Problem|Probleme|problem|co|Kein Problem!|No problem!
+# Clothing
+die|Kleidung|-|clothing; clothes|cl|Im Winter braucht man warme Kleidung.|In winter you need warm clothes.
+die|Hose|Hosen|trousers; pants|cl|Die Hose ist zu lang.|The trousers are too long.
+das|Hemd|Hemden|shirt|cl|Er trägt ein weißes Hemd.|He's wearing a white shirt.
+die|Jacke|Jacken|jacket|cl|Nimm eine Jacke mit, es ist kalt.|Take a jacket, it's cold.
+der|Mantel|Mäntel|coat|cl|Mein Mantel hängt an der Tür.|My coat is hanging on the door.
+der|Rock|Röcke|skirt|cl|Sie trägt heute einen roten Rock.|She's wearing a red skirt today.
+das|Kleid|Kleider|dress|cl|Das Kleid steht dir gut.|The dress suits you.
+der|Schuh|Schuhe|shoe|cl|Ich brauche neue Schuhe.|I need new shoes.
+der|Pullover|Pullover|jumper; sweater|cl|Der Pullover ist warm.|The jumper is warm.
+das|T-Shirt|T-Shirts|T-shirt|cl|Im Sommer trage ich T-Shirts.|In summer I wear T-shirts.
+# Body & health
+der|Kopf|Köpfe|head|hb|Mir tut der Kopf weh.|My head hurts.
+das|Auge|Augen|eye|hb|Sie hat blaue Augen.|She has blue eyes.
+das|Ohr|Ohren|ear|hb|Mein Ohr tut weh.|My ear hurts.
+die|Nase|Nasen|nose|hb|Meine Nase läuft.|My nose is running.
+der|Mund|Münder|mouth|hb|Mach bitte den Mund auf.|Please open your mouth.
+der|Zahn|Zähne|tooth|hb|Ich putze zweimal am Tag die Zähne.|I brush my teeth twice a day.
+die|Hand|Hände|hand|hb|Wasch dir bitte die Hände.|Please wash your hands.
+der|Arm|Arme|arm|hb|Er hat sich den Arm gebrochen.|He has broken his arm.
+das|Bein|Beine|leg|hb|Nach dem Sport tun mir die Beine weh.|My legs hurt after sport.
+der|Fuß|Füße|foot|hb|Ich gehe zu Fuß.|I'm going on foot.
+der|Bauch|Bäuche|belly; stomach|hb|Ich habe Bauchschmerzen.|I have a stomach ache.
+der|Rücken|Rücken|back|hb|Mein Rücken tut weh.|My back hurts.
+das|Haar|Haare|hair|hb|Sie hat lange Haare.|She has long hair.
+das|Fieber|-|fever; temperature|hb|Das Kind hat Fieber.|The child has a temperature.
+der|Schmerz|Schmerzen|pain|hb|Haben Sie Schmerzen?|Are you in pain?
+die|Apotheke|Apotheken|pharmacy; chemist's|hb|Die Apotheke ist neben dem Supermarkt.|The pharmacy is next to the supermarket.
+# Nature & weather
+das|Wetter|-|weather|nw|Wie ist das Wetter heute?|What's the weather like today?
+der|Regen|-|rain|nw|Morgen kommt Regen.|Rain is coming tomorrow.
+der|Schnee|-|snow|nw|Die Kinder spielen im Schnee.|The children are playing in the snow.
+der|Wind|Winde|wind|nw|Heute ist viel Wind.|It's very windy today.
+der|Baum|Bäume|tree|nw|Vor dem Haus steht ein großer Baum.|There's a big tree in front of the house.
+die|Blume|Blumen|flower|nw|Ich bringe dir Blumen mit.|I'll bring you flowers.
+das|Tier|Tiere|animal|nw|Hast du ein Tier zu Hause?|Do you have a pet at home?
+# Leisure
+das|Hobby|Hobbys|hobby|lh|Mein Hobby ist Lesen.|My hobby is reading.
+der|Sport|-|sport; exercise|lh|Ich mache dreimal pro Woche Sport.|I exercise three times a week.
+der|Fußball|Fußbälle|football; soccer; football (ball)|lh|Am Samstag spielen wir Fußball.|On Saturday we play football.
+die|Musik|-|music|lh|Ich höre gern Musik.|I like listening to music.
+der|Film|Filme|film; movie|lh|Der Film war spannend.|The film was exciting.
+das|Kino|Kinos|cinema|lh|Gehen wir heute Abend ins Kino?|Shall we go to the cinema tonight?
+das|Spiel|Spiele|game; match|lh|Das Spiel beginnt um 20 Uhr.|The match starts at 8 pm.
+das|Foto|Fotos|photo|lh|Darf ich ein Foto machen?|May I take a photo?
+das|Schwimmbad|Schwimmbäder|swimming pool|lh|Im Sommer gehen wir ins Schwimmbad.|In summer we go to the swimming pool.
+die|Freizeit|-|free time; leisure|lh|Was machst du in deiner Freizeit?|What do you do in your free time?
+das|Geschenk|Geschenke|present; gift|lh|Das Geschenk ist für dich.|The present is for you.
+# Daily life, numbers
+die|Farbe|Farben|colour|dl|Welche Farbe hat dein Auto?|What colour is your car?
+die|Zahl|Zahlen|number|nq|Schreiben Sie die Zahlen auf.|Write down the numbers.
+das|Stück|Stücke|piece|nq|Ich nehme ein Stück Kuchen.|I'll have a piece of cake.
+der|Liter|Liter|litre|nq|Ein Liter Milch kostet einen Euro.|A litre of milk costs one euro.
+der|Meter|Meter|metre|nq|Die Haltestelle ist 100 Meter entfernt.|The stop is 100 metres away.
+der|Kilometer|Kilometer|kilometre|nq|Bis Berlin sind es 200 Kilometer.|It's 200 kilometres to Berlin.
+das|Kilo|Kilos|kilo|nq|Zwei Kilo Äpfel, bitte.|Two kilos of apples, please.
+das|Gramm|-|gram|nq|Ich hätte gern 300 Gramm Käse.|I'd like 300 grams of cheese.

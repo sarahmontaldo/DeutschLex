@@ -1,0 +1,69 @@
+# A2 other
+adj|hässlich|ugly|dq|Das Haus ist ziemlich hässlich.|The house is pretty ugly.
+adj|kühl|cool|nw|Am Abend wird es kühl.|It gets cool in the evening.
+adj|leer|empty|dq|Die Flasche ist leer.|The bottle is empty.
+adj|hell|bright; light|dq|Die Wohnung ist schön hell.|The flat is nice and bright.
+adj|dunkel|dark|dq|Im Winter wird es früh dunkel.|In winter it gets dark early.
+adj|nah|near; close|tp|Der Bahnhof ist ganz nah.|The station is very close.
+adj|geschieden|divorced|fp|Meine Eltern sind geschieden.|My parents are divorced.
+adj|ruhig|quiet; calm|dq|Die Straße ist sehr ruhig.|The street is very quiet.
+adj|sauber|clean|hl|Die Küche ist sauber.|The kitchen is clean.
+adj|schmutzig|dirty|hl|Deine Schuhe sind schmutzig.|Your shoes are dirty.
+adj|dick|fat; thick|dq|Das Buch ist sehr dick.|The book is very thick.
+adj|dünn|thin|dq|Die Wände sind sehr dünn.|The walls are very thin.
+adj|langweilig|boring|ef|Der Film war langweilig.|The film was boring.
+adj|lustig|funny; fun|ef|Der Abend war sehr lustig.|The evening was a lot of fun.
+adj|gleich|same; equal|dq|Wir haben das gleiche Handy.|We have the same phone.
+adj|lieb|dear; sweet; kind|ef|Das ist sehr lieb von dir.|That's very sweet of you.
+adj|stark|strong|dq|Der Kaffee ist sehr stark.|The coffee is very strong.
+adj|schwach|weak|dq|Ich fühle mich noch schwach.|I still feel weak.
+adj|möglich|possible|dq|Ist das möglich?|Is that possible?
+adj|bekannt|well-known; familiar|dq|Die Stadt ist für ihr Bier bekannt.|The city is known for its beer.
+adj|berühmt|famous|dq|Er ist ein berühmter Schauspieler.|He's a famous actor.
+adj|fremd|foreign; strange; unfamiliar|dq|Ich bin hier fremd.|I'm a stranger here.
+adj|süß|sweet; cute|fd|Der Kuchen ist mir zu süß.|The cake is too sweet for me.
+adj|sauer|sour; annoyed|fd|Die Zitrone ist sauer.|The lemon is sour.
+adj|scharf|spicy; sharp|fd|Das Essen ist sehr scharf.|The food is very spicy.
+adj|zufrieden|satisfied; content|ef|Ich bin mit meiner Arbeit zufrieden.|I'm happy with my job.
+adj|nervös|nervous|ef|Vor der Prüfung bin ich nervös.|I'm nervous before the exam.
+adj|gefährlich|dangerous|dq|Die Straße ist gefährlich.|The road is dangerous.
+adj|bequem|comfortable|dq|Die Schuhe sind sehr bequem.|The shoes are very comfortable.
+adj|praktisch|practical; handy|dq|Die Tasche ist sehr praktisch.|The bag is very practical.
+adj|eilig|urgent; in a hurry|tc|Ich habe es eilig.|I'm in a hurry.
+adv|zuerst|first; at first|tc|Zuerst gehen wir einkaufen.|First we're going shopping.
+adv|danach|afterwards; after that|tc|Danach trinken wir einen Kaffee.|Afterwards we'll have a coffee.
+adv|endlich|finally; at last|tc|Endlich ist Wochenende!|Finally it's the weekend!
+adv|sofort|immediately; right away|tc|Komm sofort her!|Come here right now!
+adv|selten|rarely; seldom|tc|Ich esse selten Fleisch.|I rarely eat meat.
+adv|meistens|mostly; usually|tc|Meistens fahre ich mit dem Rad.|I usually go by bike.
+adv|vorgestern|the day before yesterday|tc|Vorgestern war ich beim Arzt.|I was at the doctor's the day before yesterday.
+adv|übermorgen|the day after tomorrow|tc|Übermorgen fliegen wir nach Rom.|The day after tomorrow we're flying to Rome.
+adv|überall|everywhere|tp|Ich habe überall gesucht.|I've looked everywhere.
+adv|draußen|outside; outdoors|tp|Die Kinder spielen draußen.|The children are playing outside.
+adv|genug|enough|nq|Wir haben genug Zeit.|We have enough time.
+adv|ziemlich|quite; rather; pretty|ge|Es ist ziemlich kalt.|It's pretty cold.
+adv|wirklich|really|ge|Das ist wirklich schön.|That's really nice.
+adv|fast|almost; nearly|ge|Ich bin fast fertig.|I'm almost done.
+adv|deshalb|therefore; that's why|ge|Ich war krank, deshalb bin ich nicht gekommen.|I was ill, that's why I didn't come.
+adv|trotzdem|nevertheless; anyway|ge|Es regnet, trotzdem gehen wir spazieren.|It's raining, but we're going for a walk anyway.
+pron|jemand|someone; somebody|ge|Ist jemand zu Hause?|Is anybody home?
+pron|niemand|nobody; no one|ge|Niemand hat angerufen.|Nobody called.
+conj|weil|because|ge|Ich bleibe zu Hause, weil ich krank bin.|I'm staying at home because I'm ill.
+conj|dass|that|ge|Ich glaube, dass er recht hat.|I think that he's right.
+conj|wenn|if; when; whenever|ge|Wenn es regnet, bleiben wir zu Hause.|If it rains, we'll stay at home.
+conj|ob|whether; if|ge|Weißt du, ob der Laden offen ist?|Do you know if the shop is open?
+conj|als|when (single past event); than|ge|Als ich klein war, wohnten wir in Bonn.|When I was little, we lived in Bonn.
+conj|sondern|but (rather)|ge|Das ist nicht rot, sondern orange.|That isn't red, it's orange.
+prep:d|ab|from (time or place onwards)|ge|Ab Montag arbeite ich wieder.|I'm back at work from Monday.
+prep:a|gegen|against; around (time)|ge|Ich komme gegen acht Uhr.|I'll come around eight.
+prep:a|durch|through|ge|Wir fahren durch den Tunnel.|We drive through the tunnel.
+prep:d|gegenüber|opposite; across from|ge|Die Bank ist gegenüber dem Bahnhof.|The bank is opposite the station.
+prep:g|während|during|ge|Während des Essens sprechen wir nicht.|We don't talk during the meal.
+expr|Viel Glück|good luck|co|Viel Glück bei der Prüfung!|Good luck in the exam!
+expr|Gute Besserung|get well soon|hb|Gute Besserung!|Get well soon!
+expr|Schönes Wochenende|have a nice weekend|co|Schönes Wochenende, bis Montag!|Have a nice weekend, see you Monday!
+expr|Guten Appetit|enjoy your meal|fd|Guten Appetit!|Enjoy your meal!
+expr|Prost|cheers|fd|Prost, auf deine Gesundheit!|Cheers, to your health!
+expr|Mach's gut|take care|co|Tschüss, mach's gut!|Bye, take care!
+expr|Na klar|of course; sure|co|„Kommst du mit?“ – „Na klar!“|"Are you coming?" – "Sure!"
+expr|Das macht nichts|it doesn't matter; never mind|co|„Entschuldigung!“ – „Das macht nichts.“|"Sorry!" – "Never mind."

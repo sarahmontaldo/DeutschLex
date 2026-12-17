@@ -1,0 +1,171 @@
+# A1 other: pos|word|english|cat|example|translation
+# adjectives
+adj|gut|good; well|dq|Das Essen ist sehr gut.|The food is very good.
+adj|schlecht|bad|dq|Das Wetter ist heute schlecht.|The weather is bad today.
+adj|groß|big; large; tall|dq|Berlin ist eine große Stadt.|Berlin is a big city.
+adj|klein|small; little|dq|Meine Wohnung ist klein.|My flat is small.
+adj|alt|old|dq|Das Haus ist sehr alt.|The house is very old.
+adj|neu|new|dq|Ich habe ein neues Handy.|I have a new phone.
+adj|jung|young|dq|Meine Lehrerin ist noch jung.|My teacher is still young.
+adj|lang|long|dq|Der Winter war lang.|The winter was long.
+adj|kurz|short|dq|Meine Haare sind kurz.|My hair is short.
+adj|schön|beautiful; nice|dq|Was für ein schöner Tag!|What a beautiful day!
+adj|teuer|expensive|sm|Das Hotel ist zu teuer.|The hotel is too expensive.
+adj|billig|cheap|sm|Die Schuhe waren sehr billig.|The shoes were very cheap.
+adj|günstig|inexpensive; good value|sm|Das Angebot ist günstig.|The offer is good value.
+adj|heiß|hot|nw|Heute ist es sehr heiß.|It's very hot today.
+adj|kalt|cold|nw|Das Wasser ist kalt.|The water is cold.
+adj|warm|warm|nw|Im Zimmer ist es warm.|It's warm in the room.
+adj|schnell|fast; quick|dq|Der Zug ist sehr schnell.|The train is very fast.
+adj|langsam|slow|dq|Sprechen Sie bitte langsam.|Please speak slowly.
+adj|leicht|easy; light|dq|Die Prüfung war leicht.|The exam was easy.
+adj|schwer|difficult; heavy|dq|Der Koffer ist schwer.|The suitcase is heavy.
+adj|richtig|correct; right|sl|Das ist richtig.|That's correct.
+adj|falsch|wrong; false|sl|Die Antwort ist falsch.|The answer is wrong.
+adj|frei|free; vacant|dq|Ist der Platz noch frei?|Is this seat still free?
+adj|besetzt|occupied; taken; engaged|dq|Die Toilette ist besetzt.|The toilet is occupied.
+adj|offen|open|dq|Das Geschäft ist bis 20 Uhr offen.|The shop is open until 8 pm.
+adj|voll|full|dq|Der Bus ist voll.|The bus is full.
+adj|krank|ill; sick|hb|Ich bin krank und bleibe im Bett.|I'm ill and staying in bed.
+adj|gesund|healthy|hb|Obst ist gesund.|Fruit is healthy.
+adj|nett|nice; kind|dq|Deine Freundin ist sehr nett.|Your friend is very nice.
+adj|freundlich|friendly|dq|Die Verkäuferin ist sehr freundlich.|The shop assistant is very friendly.
+adj|laut|loud; noisy|dq|Die Musik ist zu laut.|The music is too loud.
+adj|leise|quiet; soft|dq|Bitte sprecht leise, das Baby schläft.|Please talk quietly, the baby is asleep.
+adj|früh|early|tc|Ich stehe früh auf.|I get up early.
+adj|spät|late|tc|Es ist schon spät.|It's already late.
+adj|weit|far; wide|tp|Ist der Bahnhof weit von hier?|Is the station far from here?
+adj|ledig|single; unmarried|fp|Ich bin ledig.|I'm single.
+adj|verheiratet|married|fp|Sind Sie verheiratet?|Are you married?
+adj|fertig|finished; ready|dl|Bist du fertig?|Are you ready?
+adj|kaputt|broken|dl|Die Waschmaschine ist kaputt.|The washing machine is broken.
+adj|interessant|interesting|dq|Das Buch ist sehr interessant.|The book is very interesting.
+adj|toll|great; brilliant|ef|Der Urlaub war toll!|The holiday was great!
+adj|einfach|simple; easy|dq|Die Übung ist einfach.|The exercise is easy.
+adj|deutsch|German|co|Sie hat einen deutschen Pass.|She has a German passport.
+adj|rot|red|dq|Ich habe ein rotes Auto.|I have a red car.
+adj|blau|blue|dq|Der Himmel ist blau.|The sky is blue.
+adj|grün|green|dq|Die Ampel ist grün.|The traffic light is green.
+adj|gelb|yellow|dq|Die Banane ist gelb.|The banana is yellow.
+adj|schwarz|black|dq|Ich trinke den Kaffee schwarz.|I drink my coffee black.
+adj|weiß|white|dq|Im Winter ist alles weiß.|In winter everything is white.
+adj|grau|grey|dq|Der Himmel ist heute grau.|The sky is grey today.
+adj|braun|brown|dq|Er hat braune Augen.|He has brown eyes.
+# adverbs
+adv|heute|today|tc|Heute ist Montag.|Today is Monday.
+adv|morgen|tomorrow|tc|Morgen habe ich frei.|I'm off tomorrow.
+adv|gestern|yesterday|tc|Gestern war ich im Kino.|Yesterday I was at the cinema.
+adv|jetzt|now|tc|Ich habe jetzt keine Zeit.|I don't have time now.
+adv|bald|soon|tc|Bis bald!|See you soon!
+adv|später|later|tc|Ich rufe dich später an.|I'll call you later.
+adv|dann|then|tc|Zuerst esse ich, dann gehe ich.|First I eat, then I go.
+adv|immer|always|tc|Er kommt immer zu spät.|He always comes late.
+adv|oft|often|tc|Ich gehe oft schwimmen.|I often go swimming.
+adv|manchmal|sometimes|tc|Manchmal koche ich am Abend.|Sometimes I cook in the evening.
+adv|nie|never|tc|Ich trinke nie Kaffee.|I never drink coffee.
+adv|wieder|again|tc|Kommen Sie bald wieder!|Come again soon!
+adv|schon|already|tc|Bist du schon fertig?|Are you finished already?
+adv|noch|still; yet; more|tc|Ich wohne noch bei meinen Eltern.|I still live with my parents.
+adv|hier|here|tp|Wohnen Sie hier?|Do you live here?
+adv|dort|there|tp|Dort ist die Haltestelle.|The stop is over there.
+adv|da|there; here|tp|Ist Herr Klein da?|Is Mr Klein in?
+adv|links|left; on the left|tp|Gehen Sie hier links.|Turn left here.
+adv|rechts|right; on the right|tp|Die Apotheke ist rechts.|The pharmacy is on the right.
+adv|geradeaus|straight ahead|tp|Gehen Sie immer geradeaus.|Keep going straight ahead.
+adv|oben|up; upstairs; at the top|tp|Das Bad ist oben.|The bathroom is upstairs.
+adv|unten|down; downstairs; at the bottom|tp|Ich warte unten.|I'll wait downstairs.
+adv|zusammen|together|dl|Wir lernen zusammen.|We study together.
+adv|allein|alone; on one's own|dl|Ich wohne allein.|I live alone.
+adv|auch|also; too|ge|Ich komme auch mit.|I'm coming too.
+adv|sehr|very|ge|Das ist sehr gut.|That's very good.
+adv|gern|gladly; like to (+ verb)|ef|Ich lese gern.|I like reading.
+adv|nur|only; just|ge|Ich habe nur zehn Euro.|I only have ten euros.
+adv|vielleicht|maybe; perhaps|ge|Vielleicht komme ich morgen.|Maybe I'll come tomorrow.
+adv|leider|unfortunately|ef|Ich habe leider keine Zeit.|Unfortunately I don't have time.
+adv|natürlich|of course; naturally|ge|Natürlich helfe ich dir.|Of course I'll help you.
+adv|wo|where|ge|Wo wohnst du?|Where do you live?
+adv|woher|where from|ge|Woher kommen Sie?|Where are you from?
+adv|wohin|where to|ge|Wohin fährst du im Urlaub?|Where are you going on holiday?
+adv|wann|when|ge|Wann beginnt der Kurs?|When does the course start?
+adv|wie|how|ge|Wie geht es dir?|How are you?
+adv|warum|why|ge|Warum lernst du Deutsch?|Why are you learning German?
+adv|wie viel|how much; how many|ge|Wie viel kostet die Jacke?|How much is the jacket?
+# pronouns
+pron|ich|I|ge|Ich heiße Maria.|My name is Maria.
+pron|du|you (informal singular)|ge|Kommst du heute?|Are you coming today?
+pron|er|he; it (masculine noun)|ge|Er ist mein Bruder.|He's my brother.
+pron|sie|she; they; it (feminine noun)|ge|Sie wohnt in Köln.|She lives in Cologne.
+pron|es|it|ge|Es regnet.|It's raining.
+pron|wir|we|ge|Wir lernen Deutsch.|We're learning German.
+pron|ihr|you (informal plural)|ge|Habt ihr Hunger?|Are you (all) hungry?
+pron|Sie|you (formal)|ge|Sprechen Sie Englisch?|Do you speak English?
+pron|man|one; you; people (in general)|ge|Wie sagt man das auf Deutsch?|How do you say that in German?
+pron|wer|who|ge|Wer ist das?|Who is that?
+pron|was|what|ge|Was ist das?|What is that?
+pron|welcher|which|ge|Welcher Bus fährt zum Bahnhof?|Which bus goes to the station?
+pron|etwas|something; some|ge|Möchtest du etwas trinken?|Would you like something to drink?
+pron|nichts|nothing|ge|Ich habe nichts gesagt.|I didn't say anything.
+pron|alles|everything; all|ge|Alles klar!|All clear!
+# conjunctions
+conj|und|and|ge|Ich trinke Kaffee und esse ein Brötchen.|I drink coffee and eat a roll.
+conj|oder|or|ge|Möchtest du Tee oder Kaffee?|Would you like tea or coffee?
+conj|aber|but|ge|Das Auto ist schön, aber teuer.|The car is nice but expensive.
+conj|denn|because; for|ge|Ich bleibe zu Hause, denn ich bin krank.|I'm staying home because I'm ill.
+# prepositions
+prep:w|an|at; on (vertical surface); to|ge|Das Bild hängt an der Wand.|The picture is hanging on the wall.
+prep:w|auf|on (top of); onto|ge|Das Handy liegt auf dem Tisch.|The phone is on the table.
+prep:d|aus|from; out of|ge|Ich komme aus Italien.|I come from Italy.
+prep:d|bei|at (someone's place); near; with|ge|Ich wohne bei meinen Eltern.|I live with my parents.
+prep:a|bis|until; as far as|ge|Der Laden ist bis 20 Uhr geöffnet.|The shop is open until 8 pm.
+prep:d|nach|to (cities, countries); after|ge|Nach dem Essen fahren wir nach Hause.|After the meal we drive home.
+prep:d|von|from; of; by|ge|Das ist ein Geschenk von meiner Mutter.|That's a present from my mother.
+prep:d|zu|to (people, places)|ge|Ich gehe zum Arzt.|I'm going to the doctor.
+prep:a|um|at (clock time); around|ge|Der Kurs beginnt um neun Uhr.|The course starts at nine o'clock.
+prep:a|ohne|without|ge|Ich trinke Kaffee ohne Zucker.|I drink coffee without sugar.
+prep:w|vor|in front of; before; ago|ge|Ich warte vor dem Kino.|I'll wait in front of the cinema.
+prep:w|hinter|behind|ge|Der Garten ist hinter dem Haus.|The garden is behind the house.
+prep:w|neben|next to; beside|ge|Die Bank ist neben der Post.|The bank is next to the post office.
+prep:w|über|over; above; about|ge|Die Lampe hängt über dem Tisch.|The lamp is hanging above the table.
+prep:w|unter|under; below|ge|Die Katze liegt unter dem Bett.|The cat is lying under the bed.
+prep:w|zwischen|between|ge|Das Café ist zwischen der Bank und der Post.|The café is between the bank and the post office.
+prep:d|seit|since; for (time)|ge|Ich wohne seit drei Jahren hier.|I've lived here for three years.
+# numerals
+num|null|zero|nq|Die Vorwahl beginnt mit null.|The area code starts with zero.
+num|eins|one|nq|Eins, zwei, drei – los!|One, two, three – go!
+num|zwei|two|nq|Ich habe zwei Kinder.|I have two children.
+num|drei|three|nq|Der Kurs dauert drei Wochen.|The course lasts three weeks.
+num|vier|four|nq|Wir sind vier Personen.|There are four of us.
+num|fünf|five|nq|Es ist fünf nach zwölf.|It's five past twelve.
+num|sechs|six|nq|Ich stehe um sechs Uhr auf.|I get up at six o'clock.
+num|sieben|seven|nq|Die Woche hat sieben Tage.|The week has seven days.
+num|acht|eight|nq|Ich arbeite acht Stunden.|I work eight hours.
+num|neun|nine|nq|Der Laden öffnet um neun.|The shop opens at nine.
+num|zehn|ten|nq|Das kostet zehn Euro.|That costs ten euros.
+num|elf|eleven|nq|Der Zug kommt um elf Uhr.|The train comes at eleven.
+num|zwölf|twelve|nq|Ein Jahr hat zwölf Monate.|A year has twelve months.
+num|zwanzig|twenty|nq|Sie ist zwanzig Jahre alt.|She's twenty years old.
+num|dreißig|thirty|nq|Der Monat hat dreißig Tage.|The month has thirty days.
+num|hundert|hundred|nq|Das Haus ist hundert Jahre alt.|The house is a hundred years old.
+num|tausend|thousand|nq|Das Auto kostet tausend Euro.|The car costs a thousand euros.
+# expressions
+expr|Hallo|hello; hi|co|Hallo, wie geht's?|Hi, how are you?
+expr|Guten Morgen|good morning|co|Guten Morgen, Frau Weber!|Good morning, Mrs Weber!
+expr|Guten Tag|hello; good day (formal)|co|Guten Tag, ich heiße Peter Braun.|Hello, my name is Peter Braun.
+expr|Guten Abend|good evening|co|Guten Abend, meine Damen und Herren!|Good evening, ladies and gentlemen!
+expr|Gute Nacht|good night|co|Gute Nacht, schlaf gut!|Good night, sleep well!
+expr|Tschüss|bye|co|Tschüss, bis morgen!|Bye, see you tomorrow!
+expr|Auf Wiedersehen|goodbye (formal)|co|Auf Wiedersehen und vielen Dank!|Goodbye and thank you very much!
+expr|Danke|thank you; thanks|co|Danke für die Blumen!|Thanks for the flowers!
+expr|Bitte|please; you're welcome; here you are|co|Ein Wasser, bitte.|A water, please.
+expr|Wie geht's?|How are you?|co|Hallo Tom, wie geht's?|Hi Tom, how are you?
+expr|Wie bitte?|Pardon?; Sorry?|co|Wie bitte? Ich habe das nicht verstanden.|Pardon? I didn't understand that.
+expr|Ja|yes|co|Ja, gern!|Yes, gladly!
+expr|Nein|no|co|Nein, danke.|No, thank you.
+expr|Bis später|see you later|co|Ich muss los. Bis später!|I have to go. See you later!
+expr|Es tut mir leid|I'm sorry|co|Es tut mir leid, ich bin zu spät.|I'm sorry, I'm late.
+expr|Herzlichen Glückwunsch|congratulations; happy birthday|co|Herzlichen Glückwunsch zur Hochzeit!|Congratulations on your wedding!
+expr|Alles Gute|all the best; best wishes|co|Alles Gute zum Geburtstag!|Happy birthday!
+expr|Gern geschehen|you're welcome|co|„Danke!“ – „Gern geschehen!“|"Thanks!" – "You're welcome!"
+expr|Willkommen|welcome|co|Willkommen in Deutschland!|Welcome to Germany!
+expr|zu Hause|at home|hl|Ich bin heute Abend zu Hause.|I'm at home tonight.
+expr|nach Hause|(to) home|hl|Ich gehe jetzt nach Hause.|I'm going home now.

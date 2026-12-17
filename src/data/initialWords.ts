@@ -1,6 +1,9 @@
 import { GermanWord } from '../types';
+import { LEXICON_WORDS } from './lexicon';
 
-export const INITIAL_WORDS: GermanWord[] = [
+// Hand-written showcase entries (IPA, definitions, tips). The bulk of the curated
+// A1/A2 vocabulary lives in lexicon/*.txt and is generated into ./lexicon.
+const SHOWCASE_WORDS: GermanWord[] = [
   // User Example Noun
   {
     id: 'w-gepaeckabfertigung',
@@ -12,7 +15,7 @@ export const INITIAL_WORDS: GermanWord[] = [
     english: ['baggage check-in', 'baggage handling', 'handling of baggage', 'luggage check-in'],
     ipa: '[ɡəˈpɛkʔapˌfɛʁtɪɡʊŋ]',
     definitionDe: 'Prozess der Bearbeitung und Kontrolle von Gepäck an Flughäfen oder Bahnhöfen.',
-    category: 'Travel & Transport',
+    category: 'Travel & Places',
     compoundParts: [
       { part: 'Gepäck', meaning: 'luggage / baggage' },
       { part: 'Abfertigung', meaning: 'clearance / check-in / handling' }
@@ -21,7 +24,7 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Die Gepäckabfertigung öffnet zwei Stunden vor dem Abflug.', english: 'Baggage check-in opens two hours before departure.' },
       { german: 'Am Schalter für die Gepäckabfertigung gab es eine lange Warteschlange.', english: 'There was a long queue at the baggage handling counter.' }
     ],
-    mnemonicOrTip: 'Nouns ending in -ung are always feminine ("die"). E.g. die Abfertigung, die Wohnung, die Zeitung.'
+    mnemonicOrTip: 'Nouns with the suffix -ung are feminine ("die"). E.g. die Abfertigung, die Wohnung, die Zeitung.'
   },
   // A1 Nouns
   {
@@ -39,7 +42,7 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Ich esse jeden Morgen einen frischen Apfel.', english: 'I eat a fresh apple every morning.' },
       { german: 'Die Äpfel in diesem Korb sind rot und süß.', english: 'The apples in this basket are red and sweet.' }
     ],
-    mnemonicOrTip: 'Nouns ending in -el that denote fruits or masculine tools often take "der". Think: Der Apfel fällt nicht weit vom Stamm.'
+    mnemonicOrTip: 'No reliable rule for -el nouns: der Apfel, der Löffel, but die Kartoffel, die Gabel. Learn it with its article. Proverb: "Der Apfel fällt nicht weit vom Stamm."'
   },
   {
     id: 'w-2',
@@ -73,7 +76,7 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Sie liest ein spannendes Buch über Geschichte.', english: 'She is reading an exciting book about history.' },
       { german: 'Auf dem Tisch liegen viele alte Bücher.', english: 'Many old books are lying on the table.' }
     ],
-    mnemonicOrTip: 'Neutral objects of quiet activity often take "das": das Buch, das Heft, das Blatt.'
+    mnemonicOrTip: 'No rule predicts this one: learn it as das Buch. Plural with umlaut + -er: die Bücher.'
   },
   {
     id: 'w-4',
@@ -90,7 +93,7 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Möchtest du eine Tasse schwarzen Kaffee trinken?', english: 'Would you like to drink a cup of black coffee?' },
       { german: 'Der Kaffee schmeckt heute besonders gut.', english: 'The coffee tastes especially good today.' }
     ],
-    mnemonicOrTip: 'Most popular hot caffeinated and alcoholic beverages are masculine: der Kaffee, der Tee, der Wein, der Saft (exception: das Bier).'
+    mnemonicOrTip: 'Many drinks are masculine: der Kaffee, der Tee, der Saft, der Wein. Big exceptions: das Bier, das Wasser, die Milch.'
   },
   {
     id: 'w-5',
@@ -196,7 +199,7 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Mein Großvater liest jeden Morgen die Zeitung beim Frühstück.', english: 'My grandfather reads the newspaper every morning at breakfast.' },
       { german: 'Hast du das heute in der Zeitung gesehen?', english: 'Did you see that in the newspaper today?' }
     ],
-    mnemonicOrTip: 'Golden rule: Words ending in -ung are 100% feminine ("die") and pluralize with -en!'
+    mnemonicOrTip: 'Golden rule: nouns with the suffix -ung are feminine ("die") and form the plural with -en. (Short root words like der Sprung are not -ung nouns.)'
   },
   {
     id: 'w-11',
@@ -331,7 +334,6 @@ export const INITIAL_WORDS: GermanWord[] = [
     id: 'w-17',
     german: 'Gemütlichkeit',
     article: 'die',
-    plural: 'die Gemütlichkeiten',
     partOfSpeech: 'noun',
     level: 'B2',
     english: ['coziness', 'snugness', 'warm comfort'],
@@ -348,7 +350,6 @@ export const INITIAL_WORDS: GermanWord[] = [
     id: 'w-18',
     german: 'Fernsehen',
     article: 'das',
-    plural: 'die Fernsehen',
     partOfSpeech: 'noun',
     level: 'A2',
     english: ['television', 'TV broadcasting'],
@@ -369,7 +370,6 @@ export const INITIAL_WORDS: GermanWord[] = [
     id: 'w-19',
     german: 'Wanderlust',
     article: 'die',
-    plural: 'die Wanderlüste',
     partOfSpeech: 'noun',
     level: 'B1',
     english: ['wanderlust', 'desire to hike/travel'],
@@ -597,7 +597,7 @@ export const INITIAL_WORDS: GermanWord[] = [
     english: ['important', 'essential'],
     ipa: '[ˈvɪçtɪç]',
     definitionDe: 'Von großer Bedeutung oder Tragweite.',
-    category: 'General',
+    category: 'Descriptions & Qualities',
     synonyms: ['bedeutsam', 'wesentlich', 'relevant'],
     antonyms: ['unwichtig', 'nebensächlich'],
     examples: [
@@ -631,7 +631,7 @@ export const INITIAL_WORDS: GermanWord[] = [
     english: ['difficult', 'challenging', 'hard'],
     ipa: '[ˈʃviːʁɪç]',
     definitionDe: 'Mit Mühe oder Hindernissen verbunden; nicht einfach.',
-    category: 'General',
+    category: 'Descriptions & Qualities',
     synonyms: ['kompliziert', 'mühsam', 'knifflig'],
     antonyms: ['einfach', 'leicht'],
     examples: [
@@ -742,7 +742,7 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Ich fahre mit dem Bus zur Arbeit.', english: 'I travel by bus to work.' },
       { german: 'Kommst du mit mir ins Kino?', english: 'Are you coming with me to the cinema?' }
     ],
-    mnemonicOrTip: 'ALWAYS Dativ! Remember the rhyme: "Aus, bei, mit, nach, seit, von, zu — verlangen stets das Dativ-Du!"'
+    mnemonicOrTip: 'ALWAYS Dativ! The classic list: aus, bei, mit, nach, seit, von, zu (+ gegenüber) always take the dative.'
   },
   {
     id: 'w-34',
@@ -807,7 +807,7 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Wenn die beiden über Quantenphysik reden, verstehe ich nur Bahnhof.', english: 'When those two talk about quantum physics, it\'s all Greek to me.' },
       { german: 'Kannst du das langsamer erklären? Ich verstehe nur Bahnhof.', english: 'Can you explain that more slowly? I don\'t understand anything.' }
     ],
-    mnemonicOrTip: 'Originated around WWI when exhausted soldiers only wanted to hear about the train station ("Bahnhof") to go home!'
+    mnemonicOrTip: 'Popular (unproven) story: WWI soldiers only wanted to hear about the train station ("Bahnhof") that would take them home.'
   },
   {
     id: 'w-38',
@@ -843,7 +843,6 @@ export const INITIAL_WORDS: GermanWord[] = [
     id: 'w-40',
     german: 'Kummerspeck',
     article: 'der',
-    plural: 'die Kummerspecke',
     partOfSpeech: 'noun',
     level: 'B2',
     english: ['grief bacon', 'weight gained from emotional overeating'],
@@ -971,7 +970,6 @@ export const INITIAL_WORDS: GermanWord[] = [
     id: 'w-46',
     german: 'Schadenfreude',
     article: 'die',
-    plural: 'die Schadenfreuden',
     partOfSpeech: 'noun',
     level: 'B2',
     english: ['pleasure derived from another\'s misfortune', 'schadenfreude'],
@@ -992,7 +990,6 @@ export const INITIAL_WORDS: GermanWord[] = [
     id: 'w-47',
     german: 'Weltschmerz',
     article: 'der',
-    plural: 'die Weltschmerzen',
     partOfSpeech: 'noun',
     level: 'C1',
     english: ['world-weariness', 'mental depression caused by comparison of the world as it is with an ideal state'],
@@ -1013,7 +1010,6 @@ export const INITIAL_WORDS: GermanWord[] = [
     id: 'w-48',
     german: 'Geduld',
     article: 'die',
-    plural: 'die Gedulden',
     partOfSpeech: 'noun',
     level: 'A2',
     english: ['patience'],
@@ -1044,40 +1040,6 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Welcher Ball ist für Fußball am besten geeignet?', english: 'Which ball is best suited for soccer?' }
     ],
     mnemonicOrTip: 'Maskulin: der Ball. Im Plural Umlaut: die Bälle. Häufige Komposita: Fußball, Basketball, Tennisball, Wasserball.'
-  },
-  {
-    id: 'w-haus',
-    german: 'Haus',
-    article: 'das',
-    plural: 'die Häuser',
-    partOfSpeech: 'noun',
-    level: 'A1',
-    english: ['house', 'building', 'home'],
-    ipa: '[haʊ̯s]',
-    definitionDe: 'Ein festes Gebäude, in dem Menschen wohnen oder arbeiten.',
-    category: 'Daily Life',
-    examples: [
-      { german: 'Wir wohnen in einem gemütlichen Haus mit einem großen Garten.', english: 'We live in a cozy house with a large garden.' },
-      { german: 'Ich bin müde und gehe jetzt nach Hause.', english: 'I am tired and going home now.' }
-    ],
-    mnemonicOrTip: 'Neutrum: das Haus. Plural mit Umlaut: die Häuser. Feste Redewendungen: "zu Hause" (at home), "nach Hause" (homeward).'
-  },
-  {
-    id: 'w-buch',
-    german: 'Buch',
-    article: 'das',
-    plural: 'die Bücher',
-    partOfSpeech: 'noun',
-    level: 'A1',
-    english: ['book'],
-    ipa: '[buːx]',
-    definitionDe: 'Eine Sammlung von bedruckten oder beschriebenen Blättern, die zusammengebunden sind.',
-    category: 'Daily Life',
-    examples: [
-      { german: 'Ich lese jeden Abend vor dem Schlafen ein Kapitel in meinem Buch.', english: 'Every evening before sleeping I read a chapter in my book.' },
-      { german: 'Hast du das neue Buch von diesem Autor schon gelesen?', english: 'Have you already read the new book by this author?' }
-    ],
-    mnemonicOrTip: 'Neutrum: das Buch. Plural mit Umlaut: die Bücher. Komposita: das Wörterbuch (dictionary), das Lehrbuch (textbook).'
   },
   {
     id: 'w-hund',
@@ -1127,7 +1089,7 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Er fährt jeden Morgen mit dem Auto zur Arbeit.', english: 'He drives to work by car every morning.' },
       { german: 'Das neue Auto ist sehr sparsam und leise.', english: 'The new car is very economical and quiet.' }
     ],
-    mnemonicOrTip: 'Neutrum: das Auto. Wörter aus dem Griechischen/Lateinischen auf -o sind fast immer Neutrum. Plural endet auf -s: die Autos.'
+    mnemonicOrTip: 'Neutrum: das Auto. Fremdwörter auf -o sind oft Neutrum (das Kino, das Büro), aber nicht immer (der Euro). Plural endet auf -s: die Autos.'
   },
   {
     id: 'w-tisch',
@@ -1161,23 +1123,6 @@ export const INITIAL_WORDS: GermanWord[] = [
       { german: 'Bitte nimm dir einen Stuhl und setz dich zu uns.', english: 'Please take a chair and sit with us.' }
     ],
     mnemonicOrTip: 'Maskulin: der Stuhl. Plural mit Umlaut: die Stühle.'
-  },
-  {
-    id: 'w-wasser',
-    german: 'Wasser',
-    article: 'das',
-    plural: 'die Wässer',
-    partOfSpeech: 'noun',
-    level: 'A1',
-    english: ['water'],
-    ipa: '[ˈvasɐ]',
-    definitionDe: 'Klare, durchsichtige, geruch- und geschmacklose Flüssigkeit; Grundlage allen Lebens.',
-    category: 'Food & Drink',
-    examples: [
-      { german: 'Ein Glas kaltes Wasser bitte!', english: 'A glass of cold water please!' },
-      { german: 'Man sollte täglich mindestens zwei Liter Wasser trinken.', english: 'One should drink at least two liters of water daily.' }
-    ],
-    mnemonicOrTip: 'Neutrum: das Wasser. Fast alle chemischen Flüssigkeiten und Elemente sind Neutrum (das Wasser, das Benzin, das Öl).'
   },
   {
     id: 'w-brot',
@@ -1246,18 +1191,30 @@ export const INITIAL_WORDS: GermanWord[] = [
   }
 ];
 
+export const INITIAL_WORDS: GermanWord[] = [...SHOWCASE_WORDS, ...LEXICON_WORDS];
+
 export const CATEGORIES = [
   'All',
   'Daily Life',
+  'Family & People',
+  'Home & Living',
   'Food & Drink',
+  'Shopping & Money',
+  'Clothing',
   'Travel & Places',
+  'Time & Calendar',
+  'Numbers & Quantities',
   'Work & Office',
-  'Emotions & Feelings',
+  'School & Learning',
+  'Leisure & Hobbies',
   'Health & Body',
   'Nature & Weather',
+  'Emotions & Feelings',
+  'Descriptions & Qualities',
   'Communication',
   'Grammar Essentials',
-  'Idioms & Slang'
+  'Idioms & Slang',
+  'General'
 ];
 
 export const CEFR_LEVELS: Array<{ level: string; label: string; desc: string }> = [
