@@ -1,0 +1,167 @@
+# A2 nouns
+# People
+der|Ehemann|Ehemänner|husband|fp|Ihr Ehemann arbeitet im Ausland.|Her husband works abroad.
+die|Ehefrau|Ehefrauen|wife|fp|Er kommt mit seiner Ehefrau.|He's coming with his wife.
+die|Großmutter|Großmütter|grandmother|fp|Meine Großmutter erzählt gern Geschichten.|My grandmother likes telling stories.
+der|Großvater|Großväter|grandfather|fp|Mein Großvater war Lehrer.|My grandfather was a teacher.
+der|Onkel|Onkel|uncle|fp|Mein Onkel wohnt in Amerika.|My uncle lives in America.
+die|Tante|Tanten|aunt|fp|Meine Tante hat drei Hunde.|My aunt has three dogs.
+der|Cousin|Cousins|cousin (male)|fp|Mein Cousin studiert in Berlin.|My cousin studies in Berlin.
+die|Cousine|Cousinen|cousin (female)|fp|Meine Cousine heiratet im Mai.|My cousin is getting married in May.
+der|Gast|Gäste|guest|fp|Wir haben heute Abend Gäste.|We have guests tonight.
+der|Partner|Partner|partner (male)|fp|Mein Partner kocht heute.|My partner is cooking today.
+die|Partnerin|Partnerinnen|partner (female)|fp|Seine Partnerin kommt aus Polen.|His partner is from Poland.
+die|Hochzeit|Hochzeiten|wedding|fp|Die Hochzeit war wunderschön.|The wedding was beautiful.
+das|Leben|Leben|life|fp|Das Leben in der Stadt ist teuer.|Life in the city is expensive.
+# Home
+die|Treppe|Treppen|stairs; staircase|hl|Die Treppe ist sehr steil.|The stairs are very steep.
+die|Miete|Mieten|rent|hl|Die Miete ist sehr hoch.|The rent is very high.
+die|Heizung|Heizungen|heating; radiator|hl|Die Heizung funktioniert nicht.|The heating isn't working.
+der|Herd|Herde|cooker; stove|hl|Der Topf steht auf dem Herd.|The pot is on the stove.
+die|Waschmaschine|Waschmaschinen|washing machine|hl|Die Waschmaschine ist im Keller.|The washing machine is in the basement.
+der|Keller|Keller|basement; cellar|hl|Die Fahrräder stehen im Keller.|The bikes are in the basement.
+der|Teppich|Teppiche|carpet; rug|hl|Der Teppich ist neu.|The rug is new.
+das|Regal|Regale|shelf; bookcase|hl|Die Bücher stehen im Regal.|The books are on the shelf.
+die|Wand|Wände|wall|hl|An der Wand hängt ein Bild.|There's a picture on the wall.
+das|Bild|Bilder|picture; image|hl|Das Bild ist sehr schön.|The picture is very beautiful.
+der|Boden|Böden|floor; ground|hl|Die Tasche liegt auf dem Boden.|The bag is on the floor.
+der|Müll|-|rubbish; trash|hl|Kannst du den Müll rausbringen?|Can you take the rubbish out?
+das|Licht|Lichter|light|hl|Mach bitte das Licht aus.|Please turn off the light.
+der|Topf|Töpfe|pot; saucepan|fd|Die Suppe ist im Topf.|The soup is in the pot.
+der|Teller|Teller|plate|fd|Stell die Teller auf den Tisch.|Put the plates on the table.
+die|Gabel|Gabeln|fork|fd|Ich brauche noch eine Gabel.|I need another fork.
+das|Messer|Messer|knife|fd|Das Messer ist sehr scharf.|The knife is very sharp.
+der|Löffel|Löffel|spoon|fd|Für die Suppe brauchst du einen Löffel.|You need a spoon for the soup.
+# Food
+die|Zwiebel|Zwiebeln|onion|fd|Schneide bitte die Zwiebeln.|Please chop the onions.
+die|Karotte|Karotten|carrot|fd|Kaninchen fressen gern Karotten.|Rabbits like eating carrots.
+die|Erdbeere|Erdbeeren|strawberry|fd|Im Juni gibt es frische Erdbeeren.|There are fresh strawberries in June.
+die|Birne|Birnen|pear; light bulb|fd|Die Birne ist süß und saftig.|The pear is sweet and juicy.
+das|Rindfleisch|-|beef|fd|Ich esse kein Rindfleisch.|I don't eat beef.
+das|Schweinefleisch|-|pork|fd|Ist da Schweinefleisch drin?|Is there pork in it?
+das|Öl|Öle|oil|fd|Gib etwas Öl in die Pfanne.|Put a little oil in the pan.
+der|Pfeffer|-|pepper (spice)|fd|Möchten Sie Salz und Pfeffer?|Would you like salt and pepper?
+die|Sahne|-|cream|fd|Möchtest du Sahne zum Kuchen?|Would you like cream with your cake?
+der|Joghurt|Joghurts|yoghurt|fd|Ich esse morgens Joghurt mit Obst.|I eat yoghurt with fruit in the morning.
+das|Rezept|Rezepte|recipe; prescription|fd|Kannst du mir das Rezept geben?|Can you give me the recipe?
+die|Rechnung|Rechnungen|bill; invoice|sm|Die Rechnung, bitte!|The bill, please!
+das|Trinkgeld|Trinkgelder|tip (money)|sm|In Deutschland gibt man etwa zehn Prozent Trinkgeld.|In Germany people tip about ten percent.
+die|Bestellung|Bestellungen|order|sm|Ihre Bestellung kommt morgen.|Your order arrives tomorrow.
+die|Kantine|Kantinen|canteen|wo|Wir essen mittags in der Kantine.|We eat in the canteen at lunchtime.
+# Shopping
+der|Laden|Läden|shop; store|sm|Der Laden an der Ecke hat lange offen.|The shop on the corner is open late.
+die|Kreditkarte|Kreditkarten|credit card|sm|Nehmen Sie Kreditkarten?|Do you take credit cards?
+das|Konto|Konten|bank account|sm|Ich möchte ein Konto eröffnen.|I'd like to open an account.
+die|Quittung|Quittungen|receipt|sm|Brauchen Sie eine Quittung?|Do you need a receipt?
+die|Packung|Packungen|packet; pack|sm|Eine Packung Reis, bitte.|A packet of rice, please.
+die|Dose|Dosen|can; tin|sm|Ich kaufe eine Dose Tomaten.|I'm buying a tin of tomatoes.
+die|Socke|Socken|sock|cl|Ich brauche warme Socken.|I need warm socks.
+die|Mütze|Mützen|cap; woolly hat|cl|Im Winter trage ich eine Mütze.|In winter I wear a woolly hat.
+der|Hut|Hüte|hat|cl|Der Hut gefällt mir.|I like the hat.
+der|Schal|Schals|scarf|cl|Vergiss deinen Schal nicht!|Don't forget your scarf!
+die|Brille|Brillen|glasses; spectacles|cl|Ich brauche eine neue Brille.|I need new glasses.
+der|Anzug|Anzüge|suit|cl|Er trägt einen dunklen Anzug.|He's wearing a dark suit.
+# Travel
+die|Brücke|Brücken|bridge|tp|Wir gehen über die Brücke.|We walk across the bridge.
+der|See|Seen|lake|nw|Der See ist sehr tief.|The lake is very deep.
+der|Fluss|Flüsse|river|nw|Durch Köln fließt der Rhein, ein großer Fluss.|The Rhine, a big river, flows through Cologne.
+das|Dorf|Dörfer|village|tp|Meine Großeltern wohnen in einem kleinen Dorf.|My grandparents live in a small village.
+die|Insel|Inseln|island|tp|Wir machen Urlaub auf einer Insel.|We're on holiday on an island.
+der|Ausweis|Ausweise|ID card|tp|Zeigen Sie bitte Ihren Ausweis.|Please show your ID.
+die|Verspätung|Verspätungen|delay|tp|Der Zug hat 20 Minuten Verspätung.|The train is 20 minutes late.
+der|Fahrplan|Fahrpläne|timetable|tp|Laut Fahrplan kommt der Bus um 8:10 Uhr.|According to the timetable the bus comes at 8:10.
+das|Gepäck|-|luggage; baggage|tp|Wo kann ich mein Gepäck lassen?|Where can I leave my luggage?
+die|Ampel|Ampeln|traffic light|tp|Fahr nicht bei Rot über die Ampel!|Don't run a red light!
+die|Kreuzung|Kreuzungen|crossroads; intersection|tp|An der Kreuzung gehen Sie rechts.|Turn right at the crossroads.
+der|Verkehr|-|traffic|tp|Heute ist viel Verkehr.|There's a lot of traffic today.
+der|Parkplatz|Parkplätze|car park; parking space|tp|Ich finde keinen Parkplatz.|I can't find a parking space.
+die|Tankstelle|Tankstellen|petrol station; gas station|tp|Wo ist die nächste Tankstelle?|Where is the nearest petrol station?
+der|Führerschein|Führerscheine|driving licence|tp|Ich mache gerade den Führerschein.|I'm learning to drive right now.
+die|Botschaft|Botschaften|embassy; message|tp|Ich brauche ein Visum von der Botschaft.|I need a visa from the embassy.
+das|Ausland|-|abroad; foreign countries|tp|Sie hat lange im Ausland gelebt.|She lived abroad for a long time.
+die|Grenze|Grenzen|border|tp|Wir fahren über die Grenze nach Österreich.|We're driving across the border to Austria.
+das|Rathaus|Rathäuser|town hall|tp|Das Rathaus ist am Marktplatz.|The town hall is on the market square.
+die|Polizei|-|police|tp|Rufen Sie die Polizei!|Call the police!
+# Time
+die|Sekunde|Sekunden|second|tc|Warte eine Sekunde!|Wait a second!
+der|Kalender|Kalender|calendar; diary|tc|Ich schreibe den Termin in meinen Kalender.|I'm writing the appointment in my calendar.
+das|Fest|Feste|celebration; festival|lh|Das Fest war sehr schön.|The celebration was very nice.
+der|Feiertag|Feiertage|public holiday|tc|Am Feiertag sind alle Geschäfte zu.|All shops are closed on the public holiday.
+die|Zukunft|-|future|tc|Was planst du für die Zukunft?|What are you planning for the future?
+die|Vergangenheit|-|past|tc|Das ist Vergangenheit.|That's in the past.
+# Work
+der|Kunde|Kunden|customer; client (male)|wo|Der Kunde möchte den Chef sprechen.|The customer wants to speak to the boss.
+die|Kundin|Kundinnen|customer; client (female)|wo|Die Kundin wartet schon.|The customer is already waiting.
+die|Besprechung|Besprechungen|meeting|wo|Die Besprechung dauert eine Stunde.|The meeting lasts an hour.
+die|Bewerbung|Bewerbungen|job application|wo|Ich schreibe eine Bewerbung.|I'm writing a job application.
+die|Stelle|Stellen|job; position; place|wo|Er sucht eine neue Stelle.|He's looking for a new job.
+das|Gehalt|Gehälter|salary|wo|Das Gehalt ist gut.|The salary is good.
+der|Drucker|Drucker|printer|wo|Der Drucker hat kein Papier mehr.|The printer is out of paper.
+der|Mitarbeiter|Mitarbeiter|employee; staff member (male)|wo|Die Firma sucht neue Mitarbeiter.|The company is looking for new staff.
+der|Kellner|Kellner|waiter|wo|Der Kellner bringt die Speisekarte.|The waiter brings the menu.
+die|Kellnerin|Kellnerinnen|waitress|wo|Die Kellnerin ist sehr freundlich.|The waitress is very friendly.
+der|Koch|Köche|cook; chef|wo|Der Koch empfiehlt den Fisch.|The chef recommends the fish.
+der|Ingenieur|Ingenieure|engineer|wo|Mein Bruder ist Ingenieur.|My brother is an engineer.
+die|Erfahrung|Erfahrungen|experience|wo|Haben Sie Erfahrung in diesem Beruf?|Do you have experience in this profession?
+die|Ausbildung|Ausbildungen|vocational training; apprenticeship|wo|Sie macht eine Ausbildung als Köchin.|She's training to be a cook.
+das|Praktikum|Praktika|internship|wo|Im Sommer mache ich ein Praktikum.|I'm doing an internship in the summer.
+# School
+die|Universität|Universitäten|university|sl|Er studiert an der Universität Wien.|He studies at the University of Vienna.
+die|Tafel|Tafeln|board (in classroom); bar (of chocolate)|sl|Die Lehrerin schreibt an die Tafel.|The teacher writes on the board.
+die|Übung|Übungen|exercise; practice|sl|Machen Sie bitte Übung 3.|Please do exercise 3.
+der|Fehler|Fehler|mistake; error|sl|Der Text hat viele Fehler.|The text has a lot of mistakes.
+das|Beispiel|Beispiele|example|sl|Können Sie ein Beispiel geben?|Can you give an example?
+die|Bedeutung|Bedeutungen|meaning|sl|Was ist die Bedeutung von diesem Wort?|What's the meaning of this word?
+die|Note|Noten|grade; mark|sl|Ich habe eine gute Note bekommen.|I got a good grade.
+das|Zeugnis|Zeugnisse|school report; certificate|sl|Morgen bekommen die Kinder ihre Zeugnisse.|Tomorrow the children get their school reports.
+der|Unterricht|-|lessons; classes|sl|Der Unterricht beginnt um acht Uhr.|Class starts at eight o'clock.
+# Communication
+die|Nachricht|Nachrichten|message; news|co|Ich habe deine Nachricht bekommen.|I got your message.
+die|Idee|Ideen|idea|co|Das ist eine gute Idee!|That's a good idea!
+die|Meinung|Meinungen|opinion|co|Was ist deine Meinung?|What's your opinion?
+das|Gespräch|Gespräche|conversation; talk|co|Wir hatten ein langes Gespräch.|We had a long conversation.
+die|Einladung|Einladungen|invitation|co|Danke für die Einladung!|Thanks for the invitation!
+die|Anzeige|Anzeigen|advertisement; ad|co|Ich habe die Wohnung über eine Anzeige gefunden.|I found the flat through an ad.
+die|Sache|Sachen|thing; matter|dl|Pack deine Sachen ein.|Pack your things.
+das|Ding|Dinge|thing|dl|Was ist das für ein Ding?|What kind of thing is that?
+die|Liste|Listen|list|dl|Ich schreibe eine Einkaufsliste.|I'm writing a shopping list.
+# Health
+der|Körper|Körper|body|hb|Sport ist gut für den Körper.|Exercise is good for the body.
+das|Gesicht|Gesichter|face|hb|Wasch dir das Gesicht.|Wash your face.
+der|Hals|Hälse|neck; throat|hb|Ich habe Halsschmerzen.|I have a sore throat.
+die|Gesundheit|-|health|hb|Gesundheit ist wichtig.|Health is important.
+die|Tablette|Tabletten|tablet; pill|hb|Nehmen Sie zweimal am Tag eine Tablette.|Take one tablet twice a day.
+das|Medikament|Medikamente|medicine; medication|hb|Dieses Medikament macht müde.|This medicine makes you tired.
+die|Praxis|Praxen|(doctor's) practice; surgery|hb|Die Praxis ist am Mittwoch geschlossen.|The practice is closed on Wednesday.
+die|Krankheit|Krankheiten|illness; disease|hb|Das ist eine gefährliche Krankheit.|That's a dangerous illness.
+die|Erkältung|Erkältungen|cold (illness)|hb|Ich habe eine Erkältung.|I have a cold.
+der|Husten|-|cough|hb|Der Husten ist schon besser.|The cough is already better.
+der|Unfall|Unfälle|accident|hb|Auf der Autobahn gab es einen Unfall.|There was an accident on the motorway.
+der|Notarzt|Notärzte|emergency doctor|hb|Rufen Sie sofort den Notarzt!|Call the emergency doctor immediately!
+# Nature
+die|Wolke|Wolken|cloud|nw|Am Himmel sind viele Wolken.|There are lots of clouds in the sky.
+der|Himmel|Himmel|sky; heaven|nw|Der Himmel ist heute ganz blau.|The sky is completely blue today.
+der|Vogel|Vögel|bird|nw|Die Vögel singen am Morgen.|The birds sing in the morning.
+das|Pferd|Pferde|horse|nw|Sie reitet gern auf ihrem Pferd.|She likes riding her horse.
+die|Kuh|Kühe|cow|nw|Auf der Wiese stehen Kühe.|There are cows in the meadow.
+das|Schwein|Schweine|pig|nw|Der Bauer hat viele Schweine.|The farmer has a lot of pigs.
+der|Wald|Wälder|forest; woods|nw|Wir gehen im Wald spazieren.|We go for a walk in the forest.
+der|Mond|Monde|moon|nw|Heute ist der Mond sehr hell.|The moon is very bright tonight.
+der|Stern|Sterne|star|nw|In der Nacht sieht man die Sterne.|At night you can see the stars.
+die|Luft|-|air|nw|Die Luft in den Bergen ist sehr gut.|The air in the mountains is very good.
+das|Gewitter|Gewitter|thunderstorm|nw|Heute Abend gibt es ein Gewitter.|There will be a thunderstorm this evening.
+die|Temperatur|Temperaturen|temperature|nw|Die Temperatur liegt bei 25 Grad.|The temperature is around 25 degrees.
+die|Natur|-|nature|nw|Am Wochenende sind wir gern in der Natur.|At weekends we like being out in nature.
+die|Umwelt|-|environment|nw|Wir müssen die Umwelt schützen.|We have to protect the environment.
+# Leisure
+das|Konzert|Konzerte|concert|lh|Das Konzert beginnt um 20 Uhr.|The concert starts at 8 pm.
+das|Theater|Theater|theatre|lh|Wir gehen heute ins Theater.|We're going to the theatre today.
+das|Lied|Lieder|song|lh|Das Lied kenne ich!|I know that song!
+der|Ausflug|Ausflüge|trip; outing|lh|Am Sonntag machen wir einen Ausflug.|On Sunday we're going on a trip.
+das|Zelt|Zelte|tent|lh|Wir schlafen im Zelt.|We sleep in a tent.
+die|Mannschaft|Mannschaften|team|lh|Unsere Mannschaft hat gewonnen.|Our team won.
+das|Instrument|Instrumente|instrument|lh|Spielst du ein Instrument?|Do you play an instrument?
+die|Ausstellung|Ausstellungen|exhibition|lh|Die Ausstellung im Museum ist toll.|The exhibition at the museum is great.
+# Quantities
+die|Hälfte|Hälften|half|nq|Die Hälfte der Klasse ist krank.|Half the class is ill.
+das|Paar|Paare|pair; couple|nq|Ich brauche ein Paar Schuhe.|I need a pair of shoes.

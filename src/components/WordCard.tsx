@@ -121,7 +121,7 @@ export const WordCard: React.FC<WordCardProps> = ({
             {word.verbDetails.pastPrateritum && `${word.verbDetails.pastPrateritum}, `}
             {word.verbDetails.pastParticiple && (
               <span className="font-semibold text-slate-700 dark:text-slate-300">
-                {word.verbDetails.auxiliary ? `ist/hat ${word.verbDetails.pastParticiple}` : word.verbDetails.pastParticiple}
+                {word.verbDetails.auxiliary ? `${word.verbDetails.auxiliary === 'sein' ? 'ist' : 'hat'} ${word.verbDetails.pastParticiple}` : word.verbDetails.pastParticiple}
               </span>
             )}
           </p>

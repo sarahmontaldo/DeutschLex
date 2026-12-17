@@ -7,6 +7,8 @@ export type PartOfSpeech =
   | 'adverb'
   | 'preposition'
   | 'conjunction'
+  | 'pronoun'
+  | 'numeral'
   | 'idiom'
   | 'expression';
 

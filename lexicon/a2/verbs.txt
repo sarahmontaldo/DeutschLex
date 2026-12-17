@@ -1,0 +1,56 @@
+# A2 verbs
+tun|tut|tat|getan|h|to do|dl|Was kann ich für Sie tun?|What can I do for you?
+treffen|trifft|traf|getroffen|h|to meet|fp|Ich treffe meine Freunde im Café.|I'm meeting my friends at the café.
+verlieren|verliert|verlor|verloren|h|to lose|dl|Ich habe meinen Schlüssel verloren.|I've lost my key.
+gewinnen|gewinnt|gewann|gewonnen|h|to win|lh|Wer hat das Spiel gewonnen?|Who won the match?
+benutzen|benutzt|benutzte|benutzt|h|to use|dl|Darf ich dein Handy benutzen?|May I use your phone?
+bestellen|bestellt|bestellte|bestellt|h|to order|fd|Wir möchten bitte bestellen.|We'd like to order, please.
+empfehlen|empfiehlt|empfahl|empfohlen|h|to recommend|fd|Was können Sie empfehlen?|What can you recommend?
+erzählen|erzählt|erzählte|erzählt|h|to tell; to narrate|co|Erzähl mal, wie war der Urlaub?|Tell me, how was the holiday?
+feiern|feiert|feierte|gefeiert|h|to celebrate; to party|lh|Wir feiern meinen Geburtstag im Garten.|We're celebrating my birthday in the garden.
+fallen|fällt|fiel|gefallen|s|to fall|dl|Das Glas ist auf den Boden gefallen.|The glass fell on the floor.
+tragen|trägt|trug|getragen|h|to carry; to wear|cl|Sie trägt heute ein Kleid.|She's wearing a dress today.
+legen|legt|legte|gelegt|h|to lay; to put (flat)|hl|Leg das Buch auf den Tisch.|Put the book on the table.
+stellen|stellt|stellte|gestellt|h|to put (upright); to place|hl|Stell die Flasche in den Kühlschrank.|Put the bottle in the fridge.
+setzen|setzt|setzte|gesetzt|h|to set; to put (seated)|hl|Sie setzt das Kind auf den Stuhl.|She sits the child on the chair.
+schicken|schickt|schickte|geschickt|h|to send|co|Ich schicke dir die Fotos.|I'll send you the photos.
+weinen|weint|weinte|geweint|h|to cry|ef|Das Baby weint.|The baby is crying.
+wünschen|wünscht|wünschte|gewünscht|h|to wish|ef|Ich wünsche dir viel Glück!|I wish you lots of luck!
+hoffen|hofft|hoffte|gehofft|h|to hope|ef|Ich hoffe, du kommst bald.|I hope you're coming soon.
+dauern|dauert|dauerte|gedauert|h|to last; to take (time)|tc|Wie lange dauert die Fahrt?|How long does the journey take?
+passieren|passiert|passierte|passiert|s|to happen|dl|Was ist passiert?|What happened?
+sterben|stirbt|starb|gestorben|s|to die|fp|Sein Großvater ist letztes Jahr gestorben.|His grandfather died last year.
+wandern|wandert|wanderte|gewandert|s|to hike|lh|Am Wochenende wandern wir in den Bergen.|At the weekend we're hiking in the mountains.
+rennen|rennt|rannte|gerannt|s|to run (fast)|lh|Er rennt zum Bus.|He runs for the bus.
+verdienen|verdient|verdiente|verdient|h|to earn; to deserve|wo|Sie verdient gut.|She earns well.
+reparieren|repariert|reparierte|repariert|h|to repair; to fix|dl|Kannst du mein Fahrrad reparieren?|Can you fix my bike?
+übernachten|übernachtet|übernachtete|übernachtet|h|to stay overnight|tp|Wir übernachten in einem Hotel.|We're staying overnight in a hotel.
+unterschreiben|unterschreibt|unterschrieb|unterschrieben|h|to sign|wo|Bitte unterschreiben Sie hier.|Please sign here.
+versuchen|versucht|versuchte|versucht|h|to try|dl|Ich versuche es noch einmal.|I'll try again.
+gratulieren|gratuliert|gratulierte|gratuliert|h|to congratulate (+ dative)|co|Ich gratuliere dir zum Geburtstag!|Happy birthday!
+schmecken|schmeckt|schmeckte|geschmeckt|h|to taste|fd|Die Suppe schmeckt sehr gut.|The soup tastes very good.
+erlauben|erlaubt|erlaubte|erlaubt|h|to allow; to permit|dl|Rauchen ist hier nicht erlaubt.|Smoking isn't allowed here.
+waschen|wäscht|wusch|gewaschen|h|to wash|hl|Ich wasche heute die Wäsche.|I'm doing the laundry today.
+putzen|putzt|putzte|geputzt|h|to clean|hl|Am Samstag putzen wir die Wohnung.|On Saturday we clean the flat.
+scheinen|scheint|schien|geschienen|h|to shine; to seem|nw|Die Sonne scheint.|The sun is shining.
+fotografieren|fotografiert|fotografierte|fotografiert|h|to photograph; to take photos|lh|Darf man hier fotografieren?|Are you allowed to take photos here?
+vergleichen|vergleicht|verglich|verglichen|h|to compare|sm|Vergleich die Preise im Internet.|Compare the prices online.
+funktionieren|funktioniert|funktionierte|funktioniert|h|to work; to function|dl|Der Fernseher funktioniert nicht.|The TV isn't working.
+# reflexive
+sich fühlen|fühlt sich|fühlte sich|gefühlt|h|to feel|ef|Ich fühle mich heute nicht gut.|I don't feel well today.
+sich interessieren|interessiert sich|interessierte sich|interessiert|h|to be interested (in = für)|ef|Interessierst du dich für Musik?|Are you interested in music?
+sich beeilen|beeilt sich|beeilte sich|beeilt|h|to hurry|tc|Beeil dich, der Zug fährt gleich!|Hurry up, the train is about to leave!
+# separable
+mitnehmen|nimmt mit|nahm mit|mitgenommen|h|to take along|tp|Nimm einen Regenschirm mit!|Take an umbrella with you!
+zurückkommen|kommt zurück|kam zurück|zurückgekommen|s|to come back; to return|tp|Wann kommst du zurück?|When are you coming back?
+umziehen|zieht um|zog um|umgezogen|s|to move (house)|hl|Wir ziehen nächsten Monat nach Hamburg um.|We're moving to Hamburg next month.
+aufräumen|räumt auf|räumte auf|aufgeräumt|h|to tidy up|hl|Räum bitte dein Zimmer auf!|Please tidy your room!
+kennenlernen|lernt kennen|lernte kennen|kennengelernt|h|to get to know; to meet (for the first time)|fp|Wo habt ihr euch kennengelernt?|Where did you meet?
+anziehen|zieht an|zog an|angezogen|h|to put on (clothes)|cl|Zieh eine Jacke an, es ist kalt.|Put a jacket on, it's cold.
+ausziehen|zieht aus|zog aus|ausgezogen|h|to take off (clothes)|cl|Bitte ziehen Sie die Schuhe aus.|Please take your shoes off.
+einschlafen|schläft ein|schlief ein|eingeschlafen|s|to fall asleep|dl|Ich bin vor dem Fernseher eingeschlafen.|I fell asleep in front of the TV.
+aufwachen|wacht auf|wachte auf|aufgewacht|s|to wake up|dl|Ich wache jeden Tag um sechs auf.|I wake up at six every day.
+vorbereiten|bereitet vor|bereitete vor|vorbereitet|h|to prepare|sl|Ich bereite mich auf die Prüfung vor.|I'm preparing for the exam.
+anmachen|macht an|machte an|angemacht|h|to switch on|hl|Mach bitte das Licht an.|Please switch on the light.
+ausmachen|macht aus|machte aus|ausgemacht|h|to switch off|hl|Mach bitte den Fernseher aus.|Please switch off the TV.
+zuhören|hört zu|hörte zu|zugehört|h|to listen (+ dative)|co|Hör mir bitte zu!|Please listen to me!

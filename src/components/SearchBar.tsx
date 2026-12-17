@@ -195,7 +195,12 @@ export const SearchBar: React.FC<SearchBarProps> = ({
             <option value="noun">Nomen / Substantiv</option>
             <option value="verb">Verb</option>
             <option value="adjective">Adjektiv</option>
+            <option value="adverb">Adverb</option>
             <option value="preposition">Präposition</option>
+            <option value="conjunction">Konjunktion</option>
+            <option value="pronoun">Pronomen</option>
+            <option value="numeral">Zahlwort</option>
+            <option value="expression">Ausdruck</option>
             <option value="idiom">Redewendung</option>
           </select>
 
