@@ -33,6 +33,8 @@ export const VerbConjugationTable: React.FC<VerbConjugationTableProps> = ({
     return null;
   }
 
+  const imp = conjugation.imperativ;
+
   const renderConjugationList = (rows: ConjugationRow[], tenseName: string) => (
     <div className="space-y-1.5 font-sans text-sm">
       {rows.map((row, idx) => (
@@ -51,6 +53,16 @@ export const VerbConjugationTable: React.FC<VerbConjugationTableProps> = ({
               {row.ending && (
                 <span className="text-rose-600 dark:text-rose-400 font-bold">
                   {row.ending}
+                </span>
+              )}
+              {row.reflexive && (
+                <span className="text-amber-600 dark:text-amber-400 font-semibold ml-1.5">
+                  {row.reflexive}
+                </span>
+              )}
+              {row.complement && (
+                <span className="text-slate-700 dark:text-slate-200 ml-1.5">
+                  {row.complement}
                 </span>
               )}
               {row.particle && (
@@ -103,6 +115,14 @@ export const VerbConjugationTable: React.FC<VerbConjugationTableProps> = ({
                 Trennbar ({conjugation.separablePrefix}-)
               </span>
             )}
+            {!conjugation.verified && (
+              <span
+                className="px-2 py-0.5 rounded-md font-semibold bg-rose-50 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300 border border-rose-200/60 dark:border-rose-800/60"
+                title="Nicht im geprüften Verbverzeichnis: Formen nach Regeln erzeugt"
+              >
+                Regelbasiert, ungeprüft
+              </span>
+            )}
             {conjugation.isReflexive && (
               <span className="px-2 py-0.5 rounded-md font-semibold bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200/60 dark:border-amber-800/60">
                 Reflexiv (sich)
@@ -110,6 +130,14 @@ export const VerbConjugationTable: React.FC<VerbConjugationTableProps> = ({
             )}
           </div>
         </div>
+
+        {conjugation.notes.length > 0 && (
+          <ul className="mt-3 space-y-1 text-[11px] text-slate-600 dark:text-slate-400 list-disc pl-4">
+            {conjugation.notes.map((note) => (
+              <li key={note}>{note}</li>
+            ))}
+          </ul>
+        )}
 
         {/* Tense Navigation Tabs */}
         <div className="flex items-center gap-1 mt-3 overflow-x-auto pb-1 scrollbar-none">
@@ -307,17 +335,18 @@ export const VerbConjugationTable: React.FC<VerbConjugationTableProps> = ({
             </h4>
           </div>
 
+          {imp ? (
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div className="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center justify-between">
               <div>
                 <span className="text-slate-500 text-xs block font-serif italic">du (informell)</span>
                 <span className="font-bold text-slate-900 dark:text-white text-base">
-                  {conjugation.imperativ.du}
+                  {imp.du}
                 </span>
               </div>
               <AudioButton
                 id="audio-imp-du"
-                text={conjugation.imperativ.du}
+                text={imp.du}
                 size="sm"
                 variant="subtle"
                 title="Imperativ du anhören"
@@ -328,12 +357,12 @@ export const VerbConjugationTable: React.FC<VerbConjugationTableProps> = ({
               <div>
                 <span className="text-slate-500 text-xs block font-serif italic">ihr (Gruppe)</span>
                 <span className="font-bold text-slate-900 dark:text-white text-base">
-                  {conjugation.imperativ.ihr}
+                  {imp.ihr}
                 </span>
               </div>
               <AudioButton
                 id="audio-imp-ihr"
-                text={conjugation.imperativ.ihr}
+                text={imp.ihr}
                 size="sm"
                 variant="subtle"
                 title="Imperativ ihr anhören"
@@ -344,18 +373,21 @@ export const VerbConjugationTable: React.FC<VerbConjugationTableProps> = ({
               <div>
                 <span className="text-slate-500 text-xs block font-serif italic">Sie (Höflichkeitsform)</span>
                 <span className="font-bold text-slate-900 dark:text-white text-base">
-                  {conjugation.imperativ.Sie}
+                  {imp.Sie}
                 </span>
               </div>
               <AudioButton
                 id="audio-imp-sie"
-                text={conjugation.imperativ.Sie}
+                text={imp.Sie}
                 size="sm"
                 variant="subtle"
                 title="Imperativ Sie anhören"
               />
             </div>
           </div>
+          ) : (
+            <p className="text-sm text-slate-500 dark:text-slate-400">Kein Imperativ.</p>
+          )}
         </div>
       )}
 
